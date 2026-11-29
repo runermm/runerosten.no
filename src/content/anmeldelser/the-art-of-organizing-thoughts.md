@@ -6,6 +6,7 @@ genre: Sakprosa
 publisher: Ten Speed Press
 description: "Du svarer sikkert nei, men da tar du feil ifølge Shigehiko Toyama. Og jeg gir ham rett."
 date: 2026-11-24
+forsideplass: 1
 tags: [ki]
 image: /bilder/anmeldelser/the-art-of-organizing-thoughts.jpg
 imageAlt: The Art of Organizing Thoughts av Shigehiko Toyama, stående foran en stabel bøker
