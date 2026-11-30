@@ -3,81 +3,88 @@
  "fetched": "2026-11-30",
  "books": [
   {
-   "title": "Atomtrusselen",
-   "author": "Günther Anders",
-   "status": "samling",
-   "cover": "https://static.bokelskere.no/assets/68/68b9647517fe4742ade0257e5d182158.jpg",
+   "title": "Breakneck",
+   "author": "Dan Wang",
+   "status": "lest",
+   "cover": "https://static.bokelskere.no/assets/38/38b69f674021c15b3a3c215d82f7f940.jpg",
    "order": 0
   },
   {
-   "title": "How to Save the Internet",
-   "author": "Nick Clegg",
-   "status": "samling",
-   "cover": "https://static.bokelskere.no/assets/b8/b811397fcd9dfb84b721914f1256fb68.jpg",
+   "title": "The Art of Organizing Thoughts",
+   "author": "Shigehiko Toyama",
+   "status": "lest",
+   "cover": "https://static.bokelskere.no/assets/0a/0abed97f792d40a3d58a6940b3413589.jpg",
    "order": 1
+  },
+  {
+   "title": "Atomtrusselen",
+   "author": "Günther Anders",
+   "status": "leser",
+   "cover": "https://static.bokelskere.no/assets/68/68b9647517fe4742ade0257e5d182158.jpg",
+   "order": 2
   },
   {
    "title": "Sisyphos im Maschinenraum",
    "author": "Martina Heßler",
-   "status": "samling",
+   "status": "leser",
    "cover": "https://static.bokelskere.no/assets/1e/1eab4b971fd074a447b0f8aca7a464dc.jpg",
-   "order": 2
+   "order": 3
+  },
+  {
+   "title": "How to Save the Internet",
+   "author": "Nick Clegg",
+   "status": "leser",
+   "cover": "https://static.bokelskere.no/assets/b8/b811397fcd9dfb84b721914f1256fb68.jpg",
+   "order": 4
   },
   {
    "title": "A Fabulous Debt",
    "author": "Robin Wigglesworth",
    "status": "lest",
    "cover": "https://static.bokelskere.no/assets/d6/d63d44d65a1061ebe8240cc72faa6920.jpg",
-   "order": 3
+   "order": 5
   },
   {
    "title": "Vandraren",
    "author": "Colette",
    "status": "leser",
    "cover": "https://static.bokelskere.no/assets/f3/f3960c948a93c6ed55d90d3d8102c284.jpg",
-   "order": 4
-  },
-  {
-   "title": "The Art of Organizing Thoughts",
-   "author": "Shigehiko Toyama",
-   "status": "leser",
-   "cover": "https://static.bokelskere.no/assets/0a/0abed97f792d40a3d58a6940b3413589.jpg",
-   "order": 5
+   "order": 6
   },
   {
    "title": "The AGI Chronicles",
    "author": "Kevin Roose",
    "status": "lest",
    "cover": "https://static.bokelskere.no/assets/c5/c5c451f8324454aeca9b07e93f8afcd3.jpg",
-   "order": 6
+   "order": 7
   },
   {
    "title": "Usynlig gift",
    "author": "Keigo Higashino",
    "status": "samling",
    "cover": "https://static.bokelskere.no/assets/69/694d142a7128e1e95c29f1e736f9a1fa.jpg",
-   "order": 7
+   "order": 8
   },
   {
    "title": "Teknikken og magien",
    "author": "Federico Campagna",
    "status": "samling",
    "cover": "https://static.bokelskere.no/assets/f8/f85616231e5cc584976c0bb5096d15e7.jpg",
-   "order": 8
+   "order": 9
   },
   {
    "title": "Borgen",
    "author": "Erlend O. Nødtvedt",
    "status": "leser",
    "cover": "https://static.bokelskere.no/assets/39/396c932910db07d3dab07c93bc055655.jpg",
-   "order": 9
+   "order": 10
   },
   {
    "title": "Situasjon og konstellasjon",
    "author": "Hartmut Rosa",
    "status": "lest",
    "cover": "https://static.bokelskere.no/assets/2e/2eb5936a659ea30db63a23121104a35f.jpg",
-   "order": 10
+   "order": 11
   },
   {
    "title": "Makt og marked",
@@ -85,14 +92,14 @@
    "status": "lest",
    "cover": "https://static.bokelskere.no/assets/1c/1c597ba5a165a79cfc70ad37472f4b05.jpg",
    "year": 2026,
-   "order": 11
+   "order": 12
   },
   {
    "title": "Weimar",
    "author": "Katja Hoyer",
    "status": "samling",
    "cover": "https://static.bokelskere.no/assets/55/55228ad47c73ddab6f77f36bab40c3ca.jpg",
-   "order": 12
+   "order": 13
   },
   {
    "title": "Eit spor til endes",
@@ -100,14 +107,14 @@
    "status": "lest",
    "cover": "https://static.bokelskere.no/assets/8d/8d956425847338b9a534cc4587752cba.jpg",
    "year": 2026,
-   "order": 13
+   "order": 14
   },
   {
    "title": "Chokepoints",
    "author": "Edward Fishman",
    "status": "samling",
    "cover": "https://static.bokelskere.no/assets/ec/ec16b5d43cccdb36871c6d2098a98f0a.jpg",
-   "order": 14
+   "order": 15
   },
   {
    "title": "Prophecy",
@@ -115,27 +122,20 @@
    "status": "lest",
    "cover": "https://static.bokelskere.no/assets/cf/cf5018c67b7d9bd2e16f3d56b5618331.jpg",
    "year": 2026,
-   "order": 15
+   "order": 16
   },
   {
    "title": "Abundance",
    "author": "Ezra Klein",
    "status": "samling",
    "cover": "https://static.bokelskere.no/assets/d0/d03856b5d35b5531dc4b3b38103e9e4b.jpg",
-   "order": 16
+   "order": 17
   },
   {
    "title": "Klen tröst",
    "author": "Ia Genberg",
    "status": "leser",
    "cover": "https://static.bokelskere.no/assets/3c/3cc82f3bd12fc02d25c93d22bea0c821.jpg",
-   "order": 17
-  },
-  {
-   "title": "Breakneck",
-   "author": "Dan Wang",
-   "status": "samling",
-   "cover": "https://static.bokelskere.no/assets/38/38b69f674021c15b3a3c215d82f7f940.jpg",
    "order": 18
   },
   {
