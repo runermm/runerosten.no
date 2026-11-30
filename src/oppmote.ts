@@ -22,12 +22,19 @@ export const UTE: string[] = ['sykkel', 'løping', 'tur', 'ski', 'svømming', 't
 const INNE: Inne[] = ['konsert', 'kino', 'teater', 'foredrag', 'annet'];
 
 // Readwise-bokmerke → arrangement. Typen kan settes med en tagg (konsert, kino, teater, foredrag),
-// ellers blir det «Arrangement». Datoen er dagen bokmerket ble lagret.
+// ellers blir det «Arrangement». Datoen er dagen bokmerket ble lagret, med mindre riktig dato står i
+// «datoer» i oppmote.json (lenke → ÅÅÅÅ-MM-DD).
+const DATOER: Record<string, string> = (data as { datoer?: Record<string, string> }).datoer ?? {};
+
+// Strava-økter som er lagret i Readwise, hører til ute. Ligger økta i oppmote.json, brukes dataene derfra.
+const stravaId = (url: string) => url.match(/^https?:\/\/(?:www\.)?strava\.com\/activities\/(\d+)/)?.[1];
+const ute = data.events as (Event & { stravaId?: string })[];
+
 const tilEvent = (r: Bokmerke): Event => {
   const tag = r.tags.find((t) => (INNE as string[]).includes(t)) as Inne | undefined;
-  const date = new Date(r.created).toLocaleDateString('sv-SE', { timeZone: 'Europe/Oslo' }); // ÅÅÅÅ-MM-DD
+  const date = DATOER[r.link] ?? new Date(r.created).toLocaleDateString('sv-SE', { timeZone: 'Europe/Oslo' }); // ÅÅÅÅ-MM-DD
   return {
-    type: tag ?? 'annet',
+    type: stravaId(r.link) ? 'trening' : (tag ?? 'annet'),
     title: r.title.replace(/\s+[·|]\s+[^·|]+$/, '').trim(), // «Agent Meetup Oslo · Luma» → «Agent Meetup Oslo»
     date,
     note: r.note,
@@ -42,12 +49,13 @@ export function getOppmote(): Promise<Event[]> {
     let inne: Event[] = [];
     if (OPPMOTE.inneTag) {
       try {
-        inne = ((await fetchBokmerker(OPPMOTE.inneTag)) ?? []).map(tilEvent);
+        inne = ((await fetchBokmerker(OPPMOTE.inneTag)) ?? []).filter((r) => !ute.some((e) => e.stravaId && e.stravaId === stravaId(r.link)))
+          .map(tilEvent);
       } catch (err) {
         console.warn(`${(err as Error).message}. Oppmøte inne er ikke oppdatert.`);
       }
     }
-    return [...(data.events as Event[]), ...inne].sort((a, b) => b.date.localeCompare(a.date));
+    return [...ute, ...inne].sort((a, b) => b.date.localeCompare(a.date));
   })();
   return cache;
 }

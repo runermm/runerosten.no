@@ -1,6 +1,19 @@
 {
-  "_info": "Oppmøte ute og inne. Ute (Strava): type sykkel | løping | tur | ski | svømming | trening, url = lenke til økta. Inne: konsert | kino | teater | foredrag | annet. Felter: title, date (ÅÅÅÅ-MM-DD), detail (kort), image, url, note, venue, city. Vises kronologisk. Tom liste = seksjonen skjules.",
+  "_info": "Oppmøte ute og inne. Ute (Strava): type sykkel | løping | tur | ski | svømming | trening, url = lenke til økta. Inne: konsert | kino | teater | foredrag | annet. Felter: title, date (ÅÅÅÅ-MM-DD), detail (kort), image, url, note, venue, city. Vises kronologisk. Tom liste = seksjonen skjules. «datoer»: riktig dato for arrangementer fra Readwise (lenke → ÅÅÅÅ-MM-DD), ellers brukes dagen bokmerket ble lagret.",
+  "datoer": {
+    "https://www.blaaoslo.no/events/vepsestikk/siL6EZtyFt": "2026-12-05"
+  },
   "events": [
+    {
+      "type": "ski",
+      "title": "Sjonken - nydelige spor 😃",
+      "date": "2026-11-28",
+      "detail": "2:13 t",
+      "note": "Vinteren holder stand på Romeriksåsen",
+      "image": "/bilder/oppmote/21153235057.jpg",
+      "url": "https://www.strava.com/activities/21153235057",
+      "stravaId": "21153235057"
+    },
     {
       "type": "sykkel",
       "title": "Topp runde med Arve i spiss",
