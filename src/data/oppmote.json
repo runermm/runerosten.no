@@ -1,5 +1,5 @@
 {
-  "_info": "Oppmøte ute og inne. Ute (Strava): type sykkel | løping | tur | ski | svømming | trening, url = lenke til økta. Inne: konsert | kino | teater | foredrag | annet. Felter: title, date (ÅÅÅÅ-MM-DD), detail (kort), image, url, note, venue, city. Vises kronologisk. Tom liste = seksjonen skjules. «datoer»: riktig dato for arrangementer fra Readwise (lenke → ÅÅÅÅ-MM-DD), ellers brukes dagen bokmerket ble lagret.",
+  "_info": "Oppmøte ute og inne. Ute (Strava): type sykkel | løping | tur | ski | svømming | trening, url = lenke til økta. Inne: konsert | kino | teater | foredrag | annet. Felter: title, date (ÅÅÅÅ-MM-DD), detail (kort), image, url, note, venue, city. Vises kronologisk. Tom liste = seksjonen skjules. «datoer»: overstyrer datoen for arrangementer fra Readwise (lenke → ÅÅÅÅ-MM-DD). Ellers hentes den fra arrangementssiden.",
   "datoer": {
     "https://www.blaaoslo.no/events/vepsestikk/siL6EZtyFt": "2026-12-05",
     "https://luma.com/sdens0lh": "2026-12-07",
