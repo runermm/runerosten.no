@@ -3,9 +3,12 @@ title: Breakneck / Makt og marked
 headline: "Makten og kjøkkenbordet: Tre kinesiske paradokser"
 bookAuthor: Dan Wang og Heidi Østbø Haugen
 genre: Sakprosa
+publisher: Penguin / Cappelen Damm Akademisk
 description: "Kina er en autoritær og hardhendt stat som likevel er innovativ og dynamisk. Landet er hele verdens fabrikk, men hjemme holder befolkningen igjen på pengene. I flere tiår ville partiet ha færre barn. Nå vil det ha flere, og fødselstallene faller. Hvor langt rekker ingeniørstatens makt?"
 date: 2026-12-01
 tags: []
+image: /bilder/anmeldelser/makten-og-kjokkenbordet.jpg
+imageAlt: Makt og marked av Heidi Østbø Haugen og Breakneck av Dan Wang, stående foran en bokhylle
 draft: false
 ---
 
