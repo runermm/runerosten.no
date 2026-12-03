@@ -28,7 +28,7 @@ Hvorfor er risikobegrepet innsiktsfullt? Den tyske sosiologen Hartmut Rosa gir e
 
 For å sette i gang en slik bevegelse må vi ta risiko og gå utenfor oss selv og møte en verden som er prinsipielt ukontrollerbar. Vi må gi slipp på kontrollen og åpne for at vi kan feile. På den måten kan vi oppleve mestring og resonans, men vi risikerer også friksjon og frustrasjon.
 
-I sin siste bok *"Situasjon og konstellasjon"* beskriver han hvordan skjemaer, algoritmer og apper stadig oftere staker ut beslutningene våre på forhånd. Vi går fra å handle til å utføre og mister muligheten for å oppleve resonans.
+I sin siste bok «Situasjon og konstellasjon» beskriver han hvordan skjemaer, algoritmer og apper stadig oftere staker ut beslutningene våre på forhånd. Vi går fra å handle til å utføre og mister muligheten for å oppleve resonans.
 
 I en konstellasjon vil utfallet være nærmest gitt, som ved VAR-dømming. I en situasjon har du spillerom, du må bruke skjønn, og du kan feile, lik en fotballdommer uten VAR.
 
