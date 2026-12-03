@@ -19,6 +19,8 @@ ChatGPT har vært med oss i fire år, og det er vanskelig å holde tritt med hva
 
 Men uansett hvor god en språkmodell er, har den ingenting å tape. Den har verken kropp, navn eller levebrød å miste. Selv om det er lett å tillegge den menneskelige egenskaper, deler den ikke vår verden, og det er grenser for hvilken litteratur den kan frambringe. Verken Claude eller ChatGPT tar risiko. *We aim to please* er deres væremåte.
 
+## Noe å tape
+
 Litteraturviteren Eirik Vassenden skriver i essayet «Risiko i poesien» (Vagant 2003) instruktivt om risiko. Han utfordrer både forfattere og litteraturkritikere til å utsette seg for risiko, «muligheten for å påføres et tap, eller mer konkret en skade», gjennom å søke opphold «i nærheten av tanker, begreper og ord man ikke har full dekning for». Få har levd mer opp til Vassendens oppfordring enn den danske forfatteren Solvej Balle.
 
 Hun har brukt over tre tiår på å skrive «Om udregning af rumfang», sju bind om en kvinne som våkner til den samme 18. november hver dag. Som leser kunne jeg godt ha gått lei allerede den 19. gangen. Da den første boka kom på hennes eget forlag Pelagraf, gikk hun selv fra bokhandel til bokhandel med en rullekoffert full av bøker. Hun skulle få bokhandlere til å ta inn romanen. Det var fullt mulig å takke nei. Den 19. november i år kom bind sju. Norli ble utsolgt før jeg rakk å sikre meg et eksemplar.
@@ -29,11 +31,15 @@ Erlend O. Nødtvedt tar en beslektet risiko i romanen «Borgen», hvor ikke bare
 
 Både Parelius og Nødtvedt risikerer å møte lesere som tenker det gamle språket og de antikvariske formene er fremmed staffasje. Begge valgte å ta sjansen, og anmelderne er lyriske.
 
+## Resonans
+
 Hvorfor er risikobegrepet innsiktsfullt? Den tyske sosiologen Hartmut Rosa gir et språk og en ramme for dette. Hans påstand er at for at vi skal oppleve mening, må vi erfare det han kaller resonans. I det legger han at vi må utsette oss for verden, bli berørt av omgivelsene, svare tilbake og selv bli forandret.
 
 For å sette i gang en slik bevegelse må vi ta risiko og gå utenfor oss selv og møte en verden som er prinsipielt ukontrollerbar. Vi må gi slipp på kontrollen og åpne opp for at vi kan feile. På den måten kan vi oppleve mestring og resonans, men vi risikerer også friksjon og frustrasjon.
 
 Forfattere som tar risiko, utsetter seg for det ukontrollerbare i verden og kan komme i kontakt med et stoff og et språk som ikke er tilgjengelig i en språkmodell. Noe må stå på spill for at det skal bli en tekst som dirrer og gir resonans.
+
+## Skin in the game
 
 Jan Kjærstad må gjerne bruke Claude. Det jeg lurer på, er hva han selv setter på spill ved å gjøre det. Har du *skin in the game*, for å låne Nassim Nicholas Talebs uttrykk, kan du fritt bruke hjelpemidler. Du vil bare merke at de ikke strekker til. Nødtvedt har eksempelvis vært en ivrig bruker av Nasjonalbibliotekets nettbibliotek for å finne riktig tone i romanen «Borgen», men han har likevel gjort teksten til sin.
 
