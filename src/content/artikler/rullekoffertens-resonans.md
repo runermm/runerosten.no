@@ -6,7 +6,6 @@ tags: []
 image: /bilder/artikler/rullekoffertens-resonans.jpg
 imagePortrait: true
 imageAlt: "Tre bøker på et betonggulv: Solvej Balles «Om udregning af rumfang III», Fredrik Parelius' «Salt/Land» og Erlend O. Nødtvedts «Borgen»."
-imageCredit: "Foto: Rune Røsten"
 ---
 Etter høstens KI-avsløringer og -debatt i bokbransjen prøver forfattere, forlag og forvaltning fremdeles å finne fast grunn under føttene. Det er som blant tenåringer. Alle har gjort det, men det er altfor kleint til at noen vil snakke om det.
 
