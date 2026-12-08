@@ -20,11 +20,15 @@ Heßler påpeker at den amerikanske teknologihistorikeren Melvin Kranzberg aller
 
 Hun viser hvordan mønsteret gjentar seg igjen og igjen. På sekstitallet ble bilsjåførene omtalt som kentaurer med en «hud av metall» og tilskrev «kjøretøyets krefter sin egen personlige yteevne». Å bli fratatt førerkortet gjorde vondt «som om man var blitt berøvet lemmene sine».
 
-Men de voldsomme ulykkes- og dødstallene i massebilismens tidlige fase gjorde det umulig å overse problemene. Fra 1970-tallet kom førerstøttesystemene, og siden 2022 ((u)takk, EU!) er det nær umulig å sette seg inn i en ny bil uten å bli overveldet av blinkende varsellys og -lyder. Bilen som skulle gjøre oss raskere, måtte få ny teknologi for å passe på oss.
+Men de voldsomme ulykkes- og dødstallene i massebilismens tidlige fase gjorde det umulig å overse problemene, rundt 1970 døde årlig 500 i den norske trafikken. Fra midten av 1970-tallet kom førerstøttesystemene, og siden 2022 ((u)takk, EU!) er det nær umulig å sette seg inn i en ny bil uten å bli overveldet av blinkende varsellys og -lyder. Bilen som skulle gjøre oss raskere, måtte få ny teknologi for å passe på oss, men fremdeles omkommer omtrent 100 personer på norske veier hvert år.
+
+Heßlers ultimate eksempel på hvor galt det kunne gått er sovjeteren Stanislav Petrov, natt til 27. september 1983, da maskinene, som han passet på, varslet at et amerikansk rakettangrep var i gang. Heldigvis stolte han mer på sin [egen dømmekraft enn maskinenes datakraft](/anmeldelser/datakraft-vs-dommekraft/). Verden ville vært et veldig annet sted uten hans inngripen.
 
 Teknologien som skulle spare oss for arbeid og gjøre hverdagen smidigere, skaper stadig ny friksjon og merarbeid. Og vi må ikke tro at denne runddansen noensinne vil stoppe opp, advarer Martina Heßler. Vår verden er fullstendig dominert av teknologi, livet utspiller seg på teknologiens vilkår.
 
-Samtidig har vi sluppet Sisyfos inn i maskinrommet og kastet nøklene. Heßler understreker at Sisyfos, til tross for sin skjebne, var en skarpsindig type. Han var for smart, han prøvde å trosse døden og ble dømt av gudene til å rulle en tung stein opp et fjell igjen og igjen. Nå er vi alle blitt sisyfosfigurer, uavlatelig opptatt med å holde i gang den teknologien som vår tilværelse er blitt avhengig av, skriver Heßler lakonisk.
+Samtidig har vi sluppet Sisyfos inn i maskinrommet og kastet nøklene. Heßler understreker at Sisyfos, til tross for sin skjebne, var en skarpsindig type. Han var for smart, han prøvde å trosse døden og ble dømt av gudene til å rulle en tung stein opp et fjell igjen og igjen.
+
+Nå er vi alle blitt sisyfosfigurer, uavlatelig opptatt med å holde i gang den teknologien som vår tilværelse er blitt avhengig av, skriver Heßler lakonisk.
 
 Heßler har ingen illusjoner om at vi kan klare oss uten vår komplekse teknologiske verden, men hun punkterer på effektivt vis myten om den perfekte maskinen. Hennes nærlesning av teknologihistorien er særs velkommen i en tid hvor de fremste KI-labene lover oss nettopp det.
 
