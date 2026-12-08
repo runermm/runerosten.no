@@ -5,13 +5,13 @@ bookAuthor: Martina Heßler
 genre: Sakprosa
 publisher: C.H. Beck
 published: 2025
-description: "«Å kjøpe brannslukker fra brannstifterne.» Bankene betaler KI-labene for å sikre seg mot truslene labene selv står bak. Teknologihistorikeren Martina Heßler viser at mønsteret har gjentatt seg helt siden den industrielle revolusjonen: teknologien som skulle spare oss for arbeid, skaper stadig ny friksjon og merarbeid."
+description: "«Å kjøpe brannslukker fra brannstifterne», slik beskriver Jamie Dimon i banken JPMorgan situasjonen. Sjefen i en av verdens største banker er lite fornøyd med å punge ut til KI-labene for å sikre banken mot truslene labene selv står bak. Sisyfos har inntatt maskinrommet, konstaterer den tyske teknologihistorikeren Martina Heßler."
 date: 2026-12-08
 tags: []
+image: /bilder/anmeldelser/sisyfos-i-maskinrommet.jpg
+imageAlt: Omslaget til «Sisyphos im Maschinenraum» av Martina Heßler
 draft: false
 ---
-«Å kjøpe brannslukker fra brannstifterne», slik beskriver Jamie Dimon i banken JPMorgan situasjonen. Sjefen i en av verdens største banker er lite fornøyd med å punge ut til KI-labene for å sikre banken mot truslene labene selv står bak. Sisyfos har inntatt maskinrommet, konstaterer den tyske teknologihistorikeren Martina Heßler.
-
 Bankene har lovet investorene og aksjonærene store gevinster, men arbeidet med å tette sikkerhetshullene som kunstig intelligens avdekker kan fort spise opp gevinstene bankene har lovet fra nettopp KI. Boston Consulting Group anslår at bankene globalt står overfor en regning på 25 milliarder dollar for å oppgradere sikkerheten, [skriver Financial Times](https://giftarticle.ft.com/giftarticle/actions/redeem/fc49557f-65d6-4a85-9568-38e1bd6b3bc0).
 
 *A surprising turn of events* vil mange sikkert mene, men forfatteren Martina Heßler er slett ikke overrasket. I fjor ga hun ut boka «Sisyphos im Maschinenraum. Eine Geschichte der Fehlbarkeit von Mensch und Technologie» der hun gjennom en historisk gjennomgang viser at dette egentlig har vært et tydelig mønster helt fra den industrielle revolusjonen og effekten er tiltakende.
