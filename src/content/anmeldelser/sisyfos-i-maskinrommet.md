@@ -5,14 +5,14 @@ bookAuthor: Martina Heßler
 genre: Sakprosa
 publisher: C.H. Beck
 published: 2025
-description: "«Å kjøpe brannslukker fra brannstifterne», slik beskriver Jamie Dimon i banken JPMorgan situasjonen. Sjefen i en av verdens største banker er lite fornøyd med å punge ut til KI-labene for å sikre banken mot truslene labene selv står bak. Sisyfos har inntatt maskinrommet, konstaterer den tyske teknologihistorikeren Martina Heßler."
+description: "«Å kjøpe brannslukker fra brannstifterne», slik beskriver Jamie Dimon i banken JPMorgan situasjonen. Sjefen i en av verdens største banker er lite fornøyd med å punge ut til KI-labene for å sikre banken mot truslene labene selv står bak. Sisyfos, han som for evig ruller steinen opp fjellet, har inntatt maskinrommet, konstaterer den tyske teknologihistorikeren Martina Heßler."
 date: 2026-12-08
 tags: []
 image: /bilder/anmeldelser/sisyfos-i-maskinrommet.jpg
 imageAlt: Omslaget til «Sisyphos im Maschinenraum» av Martina Heßler
 draft: false
 ---
-Bankene har lovet investorene og aksjonærene store gevinster, men arbeidet med å tette sikkerhetshullene som kunstig intelligens avdekker kan fort spise opp gevinstene bankene har lovet fra nettopp KI. Boston Consulting Group anslår at bankene globalt står overfor en regning på 25 milliarder dollar for å oppgradere sikkerheten, [skriver Financial Times](https://giftarticle.ft.com/giftarticle/actions/redeem/fc49557f-65d6-4a85-9568-38e1bd6b3bc0).
+Bankene har lovet investorene og aksjonærene store gevinster, men arbeidet med å tette sikkerhetshullene som kunstig intelligens avdekker kan fort spise opp gevinstene bankene har lovet fra nettopp kunstig intelligens. Boston Consulting Group anslår at bankene globalt står overfor en regning på 25 milliarder dollar for å oppgradere sikkerheten, [skriver Financial Times](https://giftarticle.ft.com/giftarticle/actions/redeem/fc49557f-65d6-4a85-9568-38e1bd6b3bc0).
 
 *A surprising turn of events* vil mange sikkert mene, men forfatteren Martina Heßler er slett ikke overrasket. I fjor ga hun ut boka «Sisyphos im Maschinenraum. Eine Geschichte der Fehlbarkeit von Mensch und Technologie» der hun gjennom en historisk gjennomgang viser at dette egentlig har vært et tydelig mønster helt fra den industrielle revolusjonen og effekten er tiltakende.
 
@@ -30,7 +30,9 @@ Samtidig har vi sluppet Sisyfos inn i maskinrommet og kastet nøklene. Heßler u
 
 Nå er vi alle blitt sisyfosfigurer, uavlatelig opptatt med å holde i gang den teknologien som vår tilværelse er blitt avhengig av, skriver Heßler lakonisk. Etter å ha dykket dypt ned i maskinrommet og jobbet med digitaliseringen i næringslivet de siste 30 årene kjenner jeg meg godt igjen.
 
-Men hvorfor holder vi på sånn, hvorfor akselererer utviklingen framfor å bremse opp? Her lener Heßler seg på sosiologen Hartmut Rosa. Ifølge Rosa holder det moderne samfunnet seg bare stabilt så lenge det vokser, akselererer og fornyer seg. Det må hele tiden gjøre mer av verden tilgjengelig og kontrollerbar. Hver ny teknologi skal få den forrige under kontroll. Med Rosas ord gikk utsikten til stadig økning «gradvis over fra å være et løfte til å bli en trussel». Steinen må rulles, ellers står alt stille.
+Men hvorfor holder vi på sånn, hvorfor akselererer utviklingen framfor å bremse opp? Her lener Heßler seg blant annet på sosiologen Hartmut Rosa. Ifølge Rosa holder det moderne samfunnet seg bare stabilt så lenge det vokser, akselererer og fornyer seg. Det må hele tiden gjøre mer av verden tilgjengelig og kontrollerbar. Hver ny teknologi skal få den forrige under kontroll.
+
+Vi lever alle under pisken og konkurransen, mener Rosa. Det gjelder å være først og skaffe seg et fortrinn. Det gjelder både personer, organisasjoner og nasjoner. Hvis du ikke tar i bruk den nyeste teknologien til din egen fordel blir du parkert, så da får det heller være at det også har noen uintenderte konsekvenser og kostnader. Steinen må rulles, ellers står du stille.
 
 Heßler har ingen illusjoner om at vi kan klare oss uten vår komplekse teknologiske verden, men hun punkterer på effektivt vis myten om den perfekte maskinen. Hennes nærlesning av teknologihistorien er særs velkommen i en tid hvor de fremste KI-labene lover oss nettopp det.
 
