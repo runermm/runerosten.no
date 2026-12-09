@@ -28,8 +28,12 @@ Teknologien som skulle spare oss for arbeid og gjøre hverdagen smidigere, skape
 
 Samtidig har vi sluppet Sisyfos inn i maskinrommet og kastet nøklene. Heßler understreker at Sisyfos, til tross for sin skjebne, var en skarpsindig type. Han var for smart, han prøvde å trosse døden og ble dømt av gudene til å rulle en tung stein opp et fjell igjen og igjen.
 
-Nå er vi alle blitt sisyfosfigurer, uavlatelig opptatt med å holde i gang den teknologien som vår tilværelse er blitt avhengig av, skriver Heßler lakonisk.
+Nå er vi alle blitt sisyfosfigurer, uavlatelig opptatt med å holde i gang den teknologien som vår tilværelse er blitt avhengig av, skriver Heßler lakonisk. Etter å ha dykket dypt ned i maskinrommet og jobbet med digitaliseringen i næringslivet de siste 30 årene kjenner jeg meg godt igjen.
+
+Men hvorfor holder vi på sånn, hvorfor akselererer utviklingen framfor å bremse opp? Her lener Heßler seg på sosiologen Hartmut Rosa. Ifølge Rosa holder det moderne samfunnet seg bare stabilt så lenge det vokser, akselererer og fornyer seg. Det må hele tiden gjøre mer av verden tilgjengelig og kontrollerbar. Hver ny teknologi skal få den forrige under kontroll. Med Rosas ord gikk utsikten til stadig økning «gradvis over fra å være et løfte til å bli en trussel». Steinen må rulles, ellers står alt stille.
 
 Heßler har ingen illusjoner om at vi kan klare oss uten vår komplekse teknologiske verden, men hun punkterer på effektivt vis myten om den perfekte maskinen. Hennes nærlesning av teknologihistorien er særs velkommen i en tid hvor de fremste KI-labene lover oss nettopp det.
 
 «Sisyphos im Maschinenraum» finnes foreløpig bare på tysk, men fortjener en oversatt utgave og et norsk publikum. Den er svært treffende i en tid der bankene må kjøpe brannslukkere av brannstifterne.
+
+Martina Heßler skriver også innsiktsfullt om hvordan vi speiler oss i teknologien, men det får bli tema for en senere artikkel.
