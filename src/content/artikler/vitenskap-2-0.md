@@ -20,7 +20,7 @@ Allerede i sommer varslet Jacob Tsimerman, en av årets vinnere av Fields-medalj
 
 Andreas Helset, postdoktor i fysikk ved Universitetet i Stavanger, er ikke i tvil. [Han mener at alle andre fag står for tur](https://www.forskersonen.no/kronikk-kunstig-intelligens-meninger/forst-blei-matematikken-snudd-pa-hovudet-no-star-alle-andre-fag-for-tur/2746190) og at det bare er å forberede seg. Det innebærer blant annet at forskningen bør bygge på seks grunnverdier: menneskelig forståelse, redelighet, reproduserbarhet, objektivitet, åpenhet og kritisk skepsis, mener Helset. KI kan gjerne være et sentralt verktøy, men det er forskerne, ikke maskinene, som må stå ansvarlige for at resultatene er korrekte og forståelige.
 
-Det mangler ikke på eksempler som kan underbygge Helsets syn om at andre fag står for tur. Det mest kjente er naturligvis AlphaFold, DeepMinds løsning for å predikere proteinstrukturer. Den ga Demis Hassabis og John Jumper Nobelprisen i kjemi i 2024.
+Det mangler ikke på eksempler som kan underbygge Helsets syn om at kunstig intelligens vil forvandle alle fag. Det mest kjente er naturligvis AlphaFold, DeepMinds løsning for å predikere proteinstrukturer. Den ga Demis Hassabis og John Jumper Nobelprisen i kjemi i 2024.
 
 Ved Imperial College London [foreslo en KI-basert forskningsassistent](https://artificialscience.org/2026/09/ai-co-scientists-nature-feature/) på rundt to dager en forklaring som forskerne allerede hadde bekreftet gjennom forsøk. Modellen hadde ingen tilgang til de upubliserte resultatene.
 
