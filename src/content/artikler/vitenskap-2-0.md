@@ -2,7 +2,7 @@
 title: "Vitenskap 2.0: Kanarifuglen er død"
 description: "Gjennombruddene til KI-labene innen matematikk er som kanarifuglen i gruva og den er allerede død. Matematikerne sørger over å ha mistet faget slik de kjente det. Hva bør forskere i andre fag forberede seg på og hvilket ansvar har KI-labene?"
 date: 2026-12-10
-tags: [ki]
+tags: []
 ---
 De tre ledende KI-labene, OpenAI, Anthropic og Google, har kastet seg over matematikken og har publisert bevis på løpende bånd i høst. Det toppet seg med matematikeren Levent Alpöge og Claudes bevis for Riemann-hypotesen, som i 167 år har vært selve nordstjernen i matematikken.
 
