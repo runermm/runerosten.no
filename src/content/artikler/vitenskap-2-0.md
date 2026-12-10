@@ -5,6 +5,7 @@ date: 2026-12-10
 tags: []
 image: /bilder/artikler/kanarifuglen.png
 imagePortrait: true
+imageBare: true
 imageAlt: Emoji av en gul kanarifugl.
 ---
 De tre ledende KI-labene, OpenAI, Anthropic og Google, har kastet seg over matematikken og har publisert bevis på løpende bånd i høst. Det toppet seg med matematikeren Levent Alpöge og Claudes bevis for Riemann-hypotesen, som i 167 år har vært selve nordstjernen i matematikken.

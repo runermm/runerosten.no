@@ -20,7 +20,7 @@ Følg `docs/LAG-DITT-EGET.md` steg for steg, og gjør det tekniske selv:
 
 - `src/config.ts`: ALT personlig (navn, domene, sitatlinje, lenker, meny, Kit-skjema, Readwise-tagger).
 - `src/content/artikler/`: synspunkter (Markdown). Felter: title, description (ingress), date, tags,
-  image/imageAlt/imageCredit/imagePortrait, linkedin, draft.
+  image/imageAlt/imageCredit/imagePortrait/imageBare (gjennomsiktig bilde, f.eks. emoji, uten skygge til høyre), linkedin, draft.
 - `src/content/anmeldelser/`: bokmeldinger. title = bokens tittel, headline = egen overskrift, bookAuthor,
   rating (valgfritt terningkast 1–6), image, bokelskere, linkedin, draft.
 - `src/data/`: bokhylle.json (boksamling), musikk.json (Tidal-album), oppmote.json (arrangementer).

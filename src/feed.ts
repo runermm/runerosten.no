@@ -12,7 +12,7 @@ export async function getFeed({ festet = true } = {}) {
     ...artikler.map(async (a) => ({
       href: `/artikler/${a.id}/`, title: a.data.title, description: a.data.description, date: a.data.date,
       forsideplass: a.data.forsideplass as number | undefined,
-      image: a.data.image, imageWide: !a.data.imagePortrait,
+      image: a.data.image, imageWide: !a.data.imagePortrait, imageBare: a.data.imageBare,
       tag: SYNSPUNKT, Content: (await render(a)).Content,
     })),
     ...anmeldelser.map(async (b) => ({

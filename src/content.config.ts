@@ -16,6 +16,7 @@ const artikler = defineCollection({
     imageAlt: z.string().optional(),
     imageCredit: z.string().optional(),
     imagePortrait: z.boolean().optional(), // stående bilde
+    imageBare: z.boolean().optional(), // gjennomsiktig bilde (f.eks. emoji): uten skygge, til høyre i teksten
     forsideplass: z.number().int().min(1).optional(), // fest innlegget på denne plassen i forsidefeeden
     utenPamelding: z.boolean().optional(), // skjul påmeldingsboksen nederst (f.eks. når den står inne i teksten)
     draft: z.boolean().default(false),

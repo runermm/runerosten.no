@@ -12,6 +12,7 @@ interface Item {
   rating?: number;
   image?: string; // lite bilde til høyre
   imageWide?: boolean; // liggende bilde (artikler) i stedet for stående (bøker)
+  imageBare?: boolean; // gjennomsiktig bilde uten skygge og avrunding
   Content?: any; // hele teksten; gir «Les mer» som utvider på samme side
   tag?: { label: string; href: string }; // f.eks. Synspunkt eller Bokmelding
 }
@@ -25,7 +26,7 @@ const { items, readMore = false } = Astro.props;
     {items.map((item, i) => (
       <li class:list={{ 'has-image': item.image }}>
         {item.image && (
-          <a href={item.href} class:list={["thumb", { wide: item.imageWide }]} tabindex="-1" aria-hidden="true">
+          <a href={item.href} class:list={["thumb", { wide: item.imageWide, bare: item.imageBare }]} tabindex="-1" aria-hidden="true">
             <img src={item.image} alt="" loading="lazy" />
           </a>
         )}
@@ -99,6 +100,7 @@ const { items, readMore = false } = Astro.props;
   .thumb img { display: block; width: 100%; height: auto; border-radius: 6px;
     box-shadow: 0 8px 18px -10px rgb(0 0 0 / 0.5); transition: transform 0.2s ease; }
   .thumb.wide { width: 11rem; }
+  .thumb.bare img { border-radius: 0; box-shadow: none; }
   .thumb:hover img { transform: translateY(-2px); }
   @media (max-width: 30rem) { .thumb { width: 5rem; } .thumb.wide { width: 7rem; } }
 </style>

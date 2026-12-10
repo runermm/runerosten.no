@@ -11,7 +11,7 @@ export async function getStaticPaths() {
 }
 const { entry } = Astro.props;
 const { Content } = await render(entry);
-const { title, description, date, updated, tags, draft, linkedin, image, imageAlt, imageCredit, imagePortrait } = entry.data;
+const { title, description, date, updated, tags, draft, linkedin, image, imageAlt, imageCredit, imagePortrait, imageBare } = entry.data;
 ---
 <Base title={title} description={description} type="article" image={image}>
   <article class="wrap">
@@ -24,7 +24,7 @@ const { title, description, date, updated, tags, draft, linkedin, image, imageAl
     <h1>{title}</h1>
     <p class="lead">{description}</p>
     {image && (
-      <figure class:list={["hero", { portrait: imagePortrait }]}>
+      <figure class:list={["hero", { portrait: imagePortrait, bare: imageBare }]}>
         <img src={image} alt={imageAlt ?? ''} />
         {imageCredit && <figcaption class="meta">{imageCredit}</figcaption>}
       </figure>
@@ -42,5 +42,8 @@ const { title, description, date, updated, tags, draft, linkedin, image, imageAl
   .hero figcaption { margin-top: 0.5rem; }
   .hero.portrait img { width: auto; max-width: 100%; max-height: 38rem; margin: 0 auto; }
   .hero.portrait figcaption { text-align: center; }
+  .hero.bare { float: right; width: 9rem; margin: 0.25rem 0 1rem 1.5rem; }
+  .hero.bare img { width: 100%; border-radius: 0; box-shadow: none; }
+  @media (max-width: 30rem) { .hero.bare { width: 6rem; } }
   .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 </style>
