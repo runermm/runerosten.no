@@ -5,6 +5,8 @@ import Rating from '../../components/Rating.astro';
 import NewsletterForm from '../../components/NewsletterForm.astro';
 import Lyspaere from '../../components/Lyspaere.astro';
 import BookCover from '../../components/BookCover.astro';
+import Del from '../../components/Del.astro';
+import { SITE } from '../../config';
 import { boker } from '../../bokhylle';
 import { getAnmeldelser, formatDate } from '../../lib';
 
@@ -18,8 +20,20 @@ const d = entry.data;
 // Omslaget hentes fra bokhyllen hvis boken finnes der.
 const norm = (t: string) => t.toLowerCase().trim();
 const bok = boker.find((b) => norm(b.title) === norm(d.title));
+const href = `/anmeldelser/${entry.id}/`;
+const kort = `/del/anmeldelser/${entry.id}.jpg`;
+const tittel = d.headline ? `${d.headline} – ${d.title} av ${d.bookAuthor}` : `${d.title} av ${d.bookAuthor}`;
+const person = { '@type': 'Person', name: SITE.author, url: SITE.url };
+// Bokmelding som «Review» av en bok, med terningkastet som karakter (1–6).
+const ld = {
+  '@type': 'Review', name: d.headline ?? `${d.title} av ${d.bookAuthor}`, description: d.description, inLanguage: SITE.lang,
+  datePublished: d.date.toISOString(), author: person, publisher: person, url: new URL(href, SITE.url).href,
+  image: new URL(d.image ?? kort, SITE.url).href,
+  itemReviewed: { '@type': 'Book', name: d.title, author: { '@type': 'Person', name: d.bookAuthor }, ...(d.published && { datePublished: String(d.published) }), ...(d.publisher && { publisher: { '@type': 'Organization', name: d.publisher } }) },
+  ...(d.rating && { reviewRating: { '@type': 'Rating', ratingValue: d.rating, bestRating: 6, worstRating: 1 } }),
+};
 ---
-<Base title={d.headline ? `${d.headline} – ${d.title} av ${d.bookAuthor}` : `${d.title} av ${d.bookAuthor}`} description={d.description} type="article" image={d.image ?? bok?.cover}>
+<Base title={tittel} description={d.description} type="article" image={kort} kort published={d.date} ld={ld}>
   <article class="wrap">
     <NewsletterForm kort="topp" />
     <p class="meta">
@@ -48,7 +62,7 @@ const bok = boker.find((b) => norm(b.title) === norm(d.title));
     </div>
 
     <div class="prose"><Content /></div>
-    <Lyspaere href={`/anmeldelser/${entry.id}/`} />
+    <Del href={href} title={d.headline ?? `${d.title} av ${d.bookAuthor}`} text={d.description}><Lyspaere href={href} /></Del>
     {d.linkedin && <p class="meta">Først publisert på <a href={d.linkedin} target="_blank" rel="noopener">LinkedIn</a>.</p>}
     {d.bokelskere && <p class="meta">Også publisert på <a href={d.bokelskere} target="_blank" rel="noopener">bokelskere.no</a>.</p>}
     <NewsletterForm />

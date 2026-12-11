@@ -28,6 +28,9 @@ Følg `docs/LAG-DITT-EGET.md` steg for steg, og gjør det tekniske selv:
   `src/leseliste.ts`, `src/podkaster.ts` og `src/oppmote.ts`.
 - `src/pages/index.astro`: forsiden er én kronologisk feed (Synspunkt/Bokmelding) avbrutt av
   Leser nå, På øret og på repeat, Oppmøte, nyhetsbrev, Fra leselisten og Fra arkivet.
+- Deling: `src/delingskort.ts` lager et delingskort (1200×630) per artikkel/bokmelding ved bygging
+  (`/del/<samling>/<id>.jpg`, satori + sharp). `src/components/Del.astro` gir delingslenker under teksten
+  (LinkedIn, Facebook, X, Bluesky, e-post, kopier lenke; telefonens delingsmeny på mobil).
 - `scripts/import-linkedin.mjs`: importerer LinkedIn-arkiv som utkast. `scripts/nullstill.mjs`: tømmer innhold.
 - `.github/workflows/publiser.yml`: bygger og publiserer ved push til main og hver morgen.
 

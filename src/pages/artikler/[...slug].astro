@@ -3,6 +3,8 @@ import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import NewsletterForm from '../../components/NewsletterForm.astro';
 import Lyspaere from '../../components/Lyspaere.astro';
+import Del from '../../components/Del.astro';
+import { SITE } from '../../config';
 import { getArtikler, formatDate } from '../../lib';
 
 export async function getStaticPaths() {
@@ -12,8 +14,17 @@ export async function getStaticPaths() {
 const { entry } = Astro.props;
 const { Content } = await render(entry);
 const { title, description, date, updated, tags, draft, linkedin, image, imageAlt, imageCredit, imagePortrait, imageBare } = entry.data;
+const href = `/artikler/${entry.id}/`;
+const kort = `/del/artikler/${entry.id}.jpg`;
+const person = { '@type': 'Person', name: SITE.author, url: SITE.url };
+const ld = {
+  '@type': 'BlogPosting', headline: title, description, inLanguage: SITE.lang,
+  datePublished: date.toISOString(), dateModified: (updated ?? date).toISOString(),
+  author: person, publisher: person, mainEntityOfPage: new URL(href, SITE.url).href,
+  image: new URL(image ?? kort, SITE.url).href,
+};
 ---
-<Base title={title} description={description} type="article" image={image}>
+<Base title={title} description={description} type="article" image={kort} kort published={date} modified={updated} ld={ld}>
   <article class="wrap">
     {!entry.data.utenPamelding && <NewsletterForm kort="topp" />}
     <p class="meta">
@@ -30,7 +41,7 @@ const { title, description, date, updated, tags, draft, linkedin, image, imageAl
       </figure>
     )}
     <div class="prose"><Content /></div>
-    <Lyspaere href={`/artikler/${entry.id}/`} />
+    <Del href={href} title={title} text={description}><Lyspaere href={href} /></Del>
     {linkedin && <p class="meta">Først publisert på <a href={linkedin} target="_blank" rel="noopener">LinkedIn</a>.</p>}
     {tags.length > 0 && <p class="tags">{tags.map((t) => <span class="tag">{t}</span>)}</p>}
     {!entry.data.utenPamelding && <NewsletterForm />}
