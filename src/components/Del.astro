@@ -1,0 +1,77 @@
+---
+// Delingslenker under en tekst. Vanlige lenker til hver tjeneste: ingen skript fra andre, ingen sporing.
+// På mobil (der telefonen har egen delingsmeny) vises i stedet én «Del»-knapp som åpner den.
+// Det som legges inni (f.eks. lyspæra) vises først på samme linje.
+import { SITE } from '../config';
+
+interface Props { href: string; title: string; text?: string } // href f.eks. /artikler/warfare-software/
+const { href, title, text } = Astro.props;
+const url = new URL(href, SITE.url).href;
+const e = encodeURIComponent;
+const lenker = [
+  { navn: 'LinkedIn', href: `https://www.linkedin.com/sharing/share-offsite/?url=${e(url)}` },
+  { navn: 'Facebook', href: `https://www.facebook.com/sharer/sharer.php?u=${e(url)}` },
+  { navn: 'X', href: `https://x.com/intent/post?text=${e(title)}&url=${e(url)}` },
+  { navn: 'Bluesky', href: `https://bsky.app/intent/compose?text=${e(`${title} ${url}`)}` },
+];
+const epost = `mailto:?subject=${e(title)}&body=${e(`${text ? `${text}\n\n` : ''}${url}`)}`;
+---
+<div class="del" data-del data-url={url} data-title={title} data-text={text}>
+  <slot />
+  <button type="button" class="del-mob" hidden>
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 12v7.5h14V12" /></svg>
+    Del
+  </button>
+  <p class="del-liste">
+    <span class="lbl">Del:</span>
+    {lenker.map((l) => <a href={l.href} target="_blank" rel="noopener">{l.navn}</a>)}
+    <a href={epost}>E-post</a>
+    <button type="button" class="kopier" hidden>Kopier lenke</button>
+  </p>
+</div>
+
+<style>
+  .del { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1rem; margin: 1.5rem 0 0.5rem;
+    font-family: var(--sans); font-size: 0.85rem; }
+  .del > :global(.lys-rad) { margin: 0; }
+  .del-liste { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 1rem; margin: 0; color: var(--muted); }
+  .lbl { font-weight: 600; }
+  .del-liste a, .kopier { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--border); padding-bottom: 1px;
+    transition: color 0.15s, border-color 0.15s; }
+  .del-liste a:hover, .kopier:hover { color: var(--text); border-bottom-color: var(--accent); }
+  .kopier { font: inherit; background: none; border-top: 0; border-inline: 0; padding-inline: 0; cursor: pointer; }
+  .kopier.ok { color: var(--accent); border-bottom-color: transparent; }
+  .del-mob { display: inline-flex; align-items: center; gap: 0.4rem; cursor: pointer;
+    font-family: var(--sans); font-size: 0.85rem; font-weight: 600; color: var(--muted);
+    background: none; border: 1px solid var(--border); border-radius: 999px; padding: 0.3rem 0.95rem 0.3rem 0.7rem; }
+  .del-mob { align-self: stretch; }
+  .del-mob:hover { color: var(--text); border-color: var(--muted); }
+  .del-mob[hidden], .kopier[hidden], .del-liste[hidden] { display: none; }
+  .del-mob path { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+</style>
+
+<script>
+  for (const boks of document.querySelectorAll<HTMLElement>('[data-del]')) {
+    const { url = '', title = '', text } = boks.dataset;
+    const mob = boks.querySelector<HTMLButtonElement>('.del-mob')!;
+    const liste = boks.querySelector<HTMLElement>('.del-liste')!;
+    const kopier = boks.querySelector<HTMLButtonElement>('.kopier')!;
+    // Telefon med egen delingsmeny: én knapp. Ellers: lenkene.
+    if (navigator.share && matchMedia('(pointer: coarse)').matches) {
+      mob.hidden = false;
+      liste.hidden = true;
+      mob.addEventListener('click', () => navigator.share({ title, text, url }).catch(() => {}));
+    }
+    if (navigator.clipboard) {
+      kopier.hidden = false;
+      kopier.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(url);
+          kopier.textContent = 'Lenken er kopiert';
+          kopier.classList.add('ok');
+          setTimeout(() => { kopier.textContent = 'Kopier lenke'; kopier.classList.remove('ok'); }, 2500);
+        } catch {}
+      });
+    }
+  }
+</script>
