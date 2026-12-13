@@ -6,7 +6,8 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "0 5 * * *" # kl. 06/07 norsk tid
+    # Skjevt minutt: jobber på hele klokkeslett blir oftere forsinket av GitHub.
+    - cron: "17 5 * * *" # kl. 06.17/07.17 norsk tid
   workflow_dispatch:
 
 permissions:
@@ -55,3 +56,35 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Sier fra (GitHub sender e-post når en jobb feiler) hvis morgenpubliseringen kom
+  # for sent, eller hvis nettstedet svarer med tomme sider etter publisering.
+  sjekk:
+    needs: publiser
+    runs-on: ubuntu-latest
+    steps:
+      - name: Svarer nettstedet med innhold?
+        run: |
+          sleep 60
+          feil=0
+          for side in / /om/ /artikler/ /rss.xml; do
+            ok=0
+            for forsok in 1 2 3 4 5; do
+              storrelse=$(curl -sL --max-time 30 -o /dev/null -w "%{size_download}" "https://runerosten.no$side?sjekk=$RANDOM" || echo 0)
+              if [ "${storrelse%.*}" -gt 500 ]; then ok=1; break; fi
+              sleep 60
+            done
+            if [ "$ok" = 1 ]; then echo "OK: $side ($storrelse byte)"; else echo "::error::$side er tom eller svarer ikke"; feil=1; fi
+          done
+          exit $feil
+      - name: Kom morgenpubliseringen i tide?
+        if: always() && github.event_name == 'schedule'
+        run: |
+          start=$(date -u +%s)
+          plan=$(date -u -d "$(date -u -d @"$start" +%F) 05:17" +%s)
+          forsinkelse=$(( (start - plan) / 60 ))
+          echo "Startet $forsinkelse minutter etter planen."
+          if [ "$forsinkelse" -gt 120 ] || [ "$forsinkelse" -lt 0 ]; then
+            echo "::error::Morgenpubliseringen startet $forsinkelse minutter for sent (GitHub forsinket den)."
+            exit 1
+          fi
