@@ -38,6 +38,6 @@ Språkmodellene gjør store mengder kunnskap tilgjengelig, men i komprimert form
 
 Hvis mange forskere bruker de samme få modellene, risikerer vi at de overser de samme tingene. Da får også selskapene som eier modellene, stor innflytelse over hva forskerne får øye på. Farrell og kollegene mener derfor at vitenskapen trenger mange ulike modeller som kan utfordre hverandre, slik forskere gjør.
 
-Derfor bør labene trekke forskere fra samfunnsvitenskap og humaniora inn i arbeidet med å utvikle og prøve ut modellene. En historiker vil for eksempel ha noe å si om hva som bør telle når kunstig intelligens foreslår opphavsmannen til en tegning på 22 minutter. Hvor godt er kildesporet? Kan en annen historiker følge det og komme til en annen konklusjon?
+Vitenskap 2.0 kommer, om vi vil eller ikke, men den bør hvile på minst to premisser. For det første er det forskerne, ikke maskinene, som står ansvarlige for at resultatene er riktige og forståelige. For det andre er modellene verktøy som gjør menneskers samlede kunnskap tilgjengelig, ikke selvstendige oppdagere, og vitenskapen trenger mange ulike modeller. For KI-labene betyr det å slippe til forskere fra flere fag, også samfunnsvitere og humanister, mens modellene utvikles. Og det betyr at vi bør ta [initiativ til å gjøre oss mindre avhengige](/artikler/fra-nygaard-til-nvidia/) av de ledende labene.
 
-Den samtalen kan KI-labene godt ta med Helset og forskerkollegene hans. De kan starte med å kondolere med kanarifuglen.
+Kanarifuglen døde for å varsle resten av gruva. Nå gjelder det å lytte.
