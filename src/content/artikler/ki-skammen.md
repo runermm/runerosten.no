@@ -64,7 +64,7 @@ Men flodbølgen av teknologisjåvinisme og troen på «the technological fix» l
 
 Den gamle skammen handlet primært om at vi var tregere, svakere og mindre presise enn maskinene. Under KI-himmelen griper skammen inn i hodet på oss, i det vi trodde vi var alene om: språk, tenkning og kreativitet. Vi skammer oss når vi sliter med å skrive enkle eposter, når språkmodellene kan formulere seg mye raskere og med bedre flyt og overbevisning.
 
-Og skammen er forvirret. Vi føler oss underlegne en teknologi vi til stadighet må korrigere. Vi vet den gjør feil og er aldri helt til å stole på. Vi vet bare ikke helt når.
+Og skammen er forvirret. Vi føler oss underlegne en teknologi vi til stadighet må korrigere. Vi vet den gjør feil og er aldri helt til å stole på. Vi vet bare ikke helt når. Også det prometeiske gapet har fått en ny form. Vi kan på sekunder produsere mer enn vi makter å etterprøve og ta ansvar for.
 
 Skammen blir absurd når vi i stadig flere situasjoner faktisk må bevise at vi er mennesker. Det kjenner både elever, studenter og forfattere på i møte med Pangram og andre KI-detektorer. Først utvikler vi kunstig intelligens som skal etterligne oss, deretter kunstig intelligens som skal avsløre etterligningene. Enda en teknologisk løsning på et teknologisk skapt problem.
 
