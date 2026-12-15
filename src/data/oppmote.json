@@ -8,6 +8,15 @@
   "events": [
     {
       "type": "ski",
+      "title": "Ring på ring på Ringkollen",
+      "date": "2026-12-13",
+      "detail": "1:07 t",
+      "image": "/bilder/oppmote/21331559741.jpg",
+      "url": "https://www.strava.com/activities/21331559741",
+      "stravaId": "21331559741"
+    },
+    {
+      "type": "ski",
       "title": "Sjonken - nydelige spor 😃",
       "date": "2026-11-28",
       "detail": "2:13 t",
