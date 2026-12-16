@@ -36,12 +36,12 @@ const ld = {
 <Base title={tittel} description={d.description} type="article" image={kort} kort published={d.date} ld={ld}>
   <article class="wrap">
     <NewsletterForm kort="topp" />
-    <p class="meta">
-      Bokanmeldelse · <time datetime={d.date.toISOString()}>{formatDate(d.date)}</time>
+    <p class="meta" data-pagefind-meta="type:Bokmelding">
+      Bokanmeldelse · <time datetime={d.date.toISOString()} data-pagefind-meta="dato">{formatDate(d.date)}</time>
       {d.draft && <> · <strong>UTKAST</strong></>}
     </p>
-    <h1>{d.headline ?? d.title}</h1>
-    <p class="lead">{d.description}</p>
+    <h1 data-pagefind-body>{d.headline ?? d.title}</h1>
+    <p class="lead" data-pagefind-body>{d.description}</p>
 
     {d.image && (
       <figure class="photo">
@@ -51,7 +51,7 @@ const ld = {
 
     <div class:list={['facts-wrap', { 'has-cover': !d.image && bok?.cover }]}>
     {!d.image && bok?.cover && <div class="cover"><BookCover bok={bok} width={480} /></div>}
-    <dl class="facts">
+    <dl class="facts" data-pagefind-body data-pagefind-meta={`bok:${d.title} av ${d.bookAuthor}`}>
       {d.headline && <div><dt>Bok</dt><dd><em>{d.title}</em></dd></div>}
       <div><dt>Forfatter</dt><dd>{d.bookAuthor}</dd></div>
       {d.published && <div><dt>Utgitt</dt><dd>{d.published}</dd></div>}
@@ -61,7 +61,7 @@ const ld = {
     </dl>
     </div>
 
-    <div class="prose"><Content /></div>
+    <div class="prose" data-pagefind-body><Content /></div>
     <Del href={href} title={d.headline ?? `${d.title} av ${d.bookAuthor}`} text={d.description}><Lyspaere href={href} /></Del>
     {d.linkedin && <p class="meta">Først publisert på <a href={d.linkedin} target="_blank" rel="noopener">LinkedIn</a>.</p>}
     {d.bokelskere && <p class="meta">Også publisert på <a href={d.bokelskere} target="_blank" rel="noopener">bokelskere.no</a>.</p>}
