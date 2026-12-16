@@ -8,13 +8,13 @@ imagePortrait: true
 imageBare: true
 imageAlt: Emoji av et rødmende ansikt omgitt av flammer.
 ---
-Mennesket er et feilbarlig og ufullkomment vesen i en verden preget av feilfri og perfekt teknologi. Det er en tankefigur som har vært dominerende de siste 200 årene, viser den tyske teknologihistorikeren Martina Heßler. Med kunstig intelligens har tankefiguren fått nytt liv, men den blir ikke noe sannere av den grunn.
+Mennesket er et feilbarlig og ufullkomment vesen i en verden preget av feilfri og perfekt teknologi. Det er en tankefigur som har vært dominerende de siste 200 årene, viser den tyske teknologihistorikeren Martina Heßler i boka «Sisyfos i maskinrommet». Med kunstig intelligens har tankefiguren fått nytt liv, men den blir ikke noe sannere av den grunn.
 
-For å forstå hvorfor tankefiguren står så sterkt, må vi gå lenger tilbake enn til 1800-tallet. I den greske mytologien var det Prometevs som stjal ilden og ga den til oss for at vi skulle overleve og utvikle oss gjennom redskaper og håndverk.
+For å forstå hvorfor tankefiguren står så sterkt, må vi gå lenger tilbake enn 200 år. I den greske mytologien var det Prometevs som stjal ilden og ga den til oss for at vi skulle overleve og utvikle oss gjennom redskaper og håndverk.
 
 Men gaven hadde en hard pris, Zevs bandt Prometevs fast på en klippe, der en ørn hver dag hakket ut leveren hans, som vokste ut igjen om natten. Allerede den første fortellingen om teknologien ender altså i en evig gjentakelse.
 
-Og historien begynner med en feil, minner Heßler oss om. Prometevs’ tvillingbror Epimetevs skulle gi gaver til alle skapninger, men glemte menneskene. Ilden var en reparasjon og siden har vi fortsatt i samme sporet, som jeg skrev om i [bokmeldingen av Heßlers bok](/anmeldelser/sisyfos-i-maskinrommet/).
+Og historien begynner også med en feil, minner Heßler oss om. Prometevs’ tvillingbror Epimetevs skulle gi gaver til alle jordens skapninger, men gjorde en feil og glemte menneskene. Ilden var en reparasjon og siden har vi fortsatt i samme sporet med å feilrette teknologien med stadig mer teknologi, som jeg skrev om i [bokmeldingen av Heßlers bok](/anmeldelser/sisyfos-i-maskinrommet/).
 
 ## Den prometeiske skammen
 
@@ -30,7 +30,7 @@ Andrew Ure klaget på 1830-tallet over den menneskelige naturs svakhet og mente 
 
 ## Det prometeiske gapet
 
-Dette vedvarer til langt ut i 20. århundre skriver Heßler og lener seg igjen på Günther Anders, som på 1950-tallet skriver om det prometeiske gapet. Ikke bare skammer vi oss over å være underlegne maskinene, men teknologien vi selv har tatt fram kan mer enn det vi selv kan forestille oss og ta ansvar for.
+Dette vedvarer til langt ut i 20. århundre skriver Heßler og lener seg igjen på Günther Anders, som på 1950-tallet ikke bare skriver om den prometeiske skammen, men også om det prometeiske gapet. Vi skammer oss over å være underlegne maskinene, og er i tillegg skamfulle over at teknologien vi selv har tatt fram kan mer enn det vi selv kan forestille oss og ta ansvar for.
 
 Det er særlig atombomben Anders peker på og viser at vi har kommet farlig nær å utvikle en teknologi vi har mistet kontrollen med og som truer med menneskehetens utslettelse.
 

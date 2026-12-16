@@ -36,6 +36,6 @@ Vi lever alle under pisken og konkurransen, mener Rosa. Det gjelder å være fø
 
 Heßler har ingen illusjoner om at vi kan klare oss uten vår komplekse teknologiske verden, men hun punkterer på effektivt vis myten om den perfekte maskinen. Hennes nærlesning av teknologihistorien er særs velkommen i en tid hvor de fremste KI-labene lover oss nettopp det.
 
-Martina Heßler skriver også innsiktsfullt om hvordan vi speiler oss i teknologien, men det får bli tema for en senere artikkel.
+Martina Heßler skriver også innsiktsfullt om hvordan vi speiler oss i teknologien, men det får bli tema for [en senere artikkel](/artikler/ki-skammen/).
 
 «Sisyphos im Maschinenraum» finnes foreløpig bare på tysk, men fortjener en oversatt utgave og et norsk publikum. Den er svært treffende i en tid der bankene må kjøpe brannslukkere av brannstifterne.
