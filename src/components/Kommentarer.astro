@@ -14,7 +14,7 @@ const pageUrl = new URL(href, Astro.site).href;
 {websiteId && (
   <section class="kommentarer" aria-labelledby="kommentarer-tittel">
     <h2 id="kommentarer-tittel">Samtale</h2>
-    <hyvor-talk-comments website-id={websiteId} page-id={pageId} page-url={pageUrl} colors="os" loading="lazy"></hyvor-talk-comments>
+    <hyvor-talk-comments website-id={websiteId} page-id={pageId} page-url={pageUrl} page-language="nb" colors="os" loading="lazy"></hyvor-talk-comments>
     <script is:inline async type="module" src="https://talk.hyvor.com/embed/embed.js"></script>
   </section>
 )}
