@@ -54,6 +54,13 @@ export const LYSPAERE = {
   endpoint: 'https://lyspaere.lyspaere.workers.dev', // f.eks. 'https://lyspaere.dittnavn.workers.dev'
 };
 
+// Kommentarer under synspunkt og bokmeldinger via Hyvor Talk (https://talk.hyvor.com).
+// Lag et nettsted i Hyvor Talk-konsollen og skriv inn website-ID-en (et tall) her. Tom = ingen kommentarfelt.
+// Innlogging (e-post, Google), språk og moderering stilles inn i konsollen, ikke her.
+export const KOMMENTARER = {
+  hyvorWebsiteId: '',
+};
+
 // Strava: innbyggingskoden for profilkortet («Share your Activities» på profilen på strava.com).
 // Lim inn hele koden mellom backtickene, eller la den stå tom for å skjule kortet.
 export const STRAVA = {

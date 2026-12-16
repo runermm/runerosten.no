@@ -1,0 +1,41 @@
+---
+// Kommentarfelt fra Hyvor Talk under en tekst. Leserne logger inn med e-post eller Google
+// (stilles inn i Hyvor Talk-konsollen). Vises bare når KOMMENTARER.hyvorWebsiteId er fylt ut.
+// Feltet lastes først når leseren har scrollet ned til det, så siden blir ikke tregere.
+import { KOMMENTARER } from '../config';
+
+interface Props { href: string } // href f.eks. /artikler/ki-skammen/
+const { href } = Astro.props;
+const websiteId = import.meta.env.PUBLIC_HYVOR_WEBSITE_ID || KOMMENTARER.hyvorWebsiteId;
+// Fast ID per tekst (samme som stien), så samtalen følger teksten selv om domenet endres.
+const pageId = href.replace(/^\/|\/$/g, '');
+const pageUrl = new URL(href, Astro.site).href;
+---
+{websiteId && (
+  <section class="kommentarer" aria-labelledby="kommentarer-tittel">
+    <h2 id="kommentarer-tittel">Samtale</h2>
+    <hyvor-talk-comments website-id={websiteId} page-id={pageId} page-url={pageUrl} colors="os" loading="lazy"></hyvor-talk-comments>
+    <script is:inline async type="module" src="https://talk.hyvor.com/embed/embed.js"></script>
+  </section>
+)}
+
+<style>
+  .kommentarer { margin: 3rem 0 1rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+  .kommentarer h2 { font-size: 1.4rem; margin: 0 0 1rem; }
+  /* Hyvor Talk henter fargene sine fra disse variablene; vi gir dem nettstedets farger (lys og mørk). */
+  hyvor-talk-comments {
+    display: block; min-height: 8rem;
+    font-family: var(--sans); font-size: 1rem; line-height: 1.6;
+    --ht-color-text: var(--text);
+    --ht-color-accent: var(--accent);
+    --ht-color-accent-text: var(--bg);
+    --ht-color-box: var(--surface);
+    --ht-color-box-text: var(--text);
+    --ht-color-box-text-light: var(--muted);
+    --ht-color-input: var(--bg);
+    --ht-box-shadow: none;
+    --ht-box-radius: 10px;
+    --ht-box-border: 1px solid var(--border);
+    --ht-button-radius: 999px;
+  }
+</style>
