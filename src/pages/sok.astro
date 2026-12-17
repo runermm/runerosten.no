@@ -1,0 +1,86 @@
+---
+// Søk i synspunkt og bokmeldinger. Søkeindeksen lages av Pagefind etter byggingen (se astro.config.ts),
+// og søket skjer i nettleseren, uten ekstern tjeneste. Fungerer derfor bare etter `npm run build`
+// (`npm run preview`), ikke i `npm run dev`.
+import Base from '../layouts/Base.astro';
+---
+<Base title="Søk" description="Søk i synspunkt og bokmeldinger.">
+  <div class="wrap">
+    <h1>Søk</h1>
+    <form class="sok" role="search" action="/sok/" data-sok>
+      <label for="q" class="skjult">Søk i synspunkt og bokmeldinger</label>
+      <input id="q" name="q" type="search" placeholder="Søk i synspunkt og bokmeldinger" autocomplete="off" spellcheck="false" />
+    </form>
+    <p class="meta status" aria-live="polite" data-status></p>
+    <ol class="treff" data-treff></ol>
+  </div>
+</Base>
+
+<script is:inline type="module">
+  const skjema = document.querySelector('[data-sok]');
+  const felt = skjema.querySelector('input');
+  const status = document.querySelector('[data-status]');
+  const liste = document.querySelector('[data-treff]');
+  const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+
+  let pagefind;
+  try {
+    pagefind = await import('/pagefind/pagefind.js');
+    await pagefind.options({ excerptLength: 28 });
+    pagefind.init();
+  } catch {
+    status.textContent = 'Søket er ikke tilgjengelig her (søkeindeksen lages når nettstedet bygges).';
+  }
+
+  let sist = 0;
+  async function sok(q) {
+    const url = new URL(location.href);
+    q ? url.searchParams.set('q', q) : url.searchParams.delete('q');
+    history.replaceState(null, '', url);
+    if (!pagefind) return;
+    const nr = ++sist;
+    if (!q.trim()) { liste.innerHTML = ''; status.textContent = ''; return; }
+    const svar = await pagefind.debouncedSearch(q, {}, 250);
+    if (svar === null || nr !== sist) return; // et nyere søk har tatt over
+    const treff = await Promise.all(svar.results.slice(0, 30).map((r) => r.data()));
+    if (nr !== sist) return;
+    const n = svar.results.length;
+    status.textContent = n === 0 ? `Ingen treff på «${q}».` : n === 1 ? '1 treff' : `${n} treff`;
+    liste.innerHTML = treff.map((t) => `
+      <li>
+        <p class="meta">${esc(t.meta.type)}${t.meta.dato ? ' · ' + esc(t.meta.dato) : ''}</p>
+        <h2><a href="${esc(t.url)}">${esc(t.meta.title)}</a></h2>
+        ${t.meta.bok ? `<p class="bok">${esc(t.meta.bok)}</p>` : ''}
+        <p class="utdrag">${t.excerpt}</p>
+      </li>`).join('');
+  }
+
+  skjema.addEventListener('submit', (e) => { e.preventDefault(); sok(felt.value); });
+  felt.addEventListener('input', () => sok(felt.value));
+  const start = new URLSearchParams(location.search).get('q');
+  if (start) { felt.value = start; sok(start); }
+  felt.focus();
+</script>
+
+<style>
+  .skjult { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .sok { margin: 1.25rem 0 0.5rem; }
+  .sok input {
+    width: 100%; font: inherit; font-family: var(--sans); font-size: 1.05rem; color: var(--text);
+    background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+    padding: 0.75rem 1rem 0.75rem 2.6rem; outline: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236e655d' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-size: 1.1rem; background-position: 0.9rem center;
+  }
+  .sok input:focus { border-color: var(--accent); }
+  .status { min-height: 1.5em; }
+  .treff { list-style: none; padding: 0; margin: 1rem 0 0; }
+  .treff :global(li) { padding: 1.25rem 0; border-top: 1px solid var(--border); }
+  .treff :global(li .meta) { margin: 0; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.72rem; font-weight: 600; }
+  .treff :global(h2) { font-size: 1.3rem; margin: 0.25rem 0 0.2rem; }
+  .treff :global(h2 a) { color: var(--text); text-decoration: none; }
+  .treff :global(h2 a:hover) { color: var(--accent); }
+  .treff :global(.bok) { margin: 0; font-style: italic; color: var(--muted); font-size: 1rem; }
+  .treff :global(.utdrag) { margin: 0.35rem 0 0; font-size: 1rem; line-height: 1.6; }
+  .treff :global(mark) { background: color-mix(in srgb, var(--accent) 18%, transparent); color: inherit; padding: 0 0.1em; border-radius: 2px; }
+</style>

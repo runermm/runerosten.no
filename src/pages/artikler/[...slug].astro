@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import NewsletterForm from '../../components/NewsletterForm.astro';
 import Lyspaere from '../../components/Lyspaere.astro';
 import Del from '../../components/Del.astro';
+import Kommentarer from '../../components/Kommentarer.astro';
 import { SITE } from '../../config';
 import { getArtikler, formatDate } from '../../lib';
 
@@ -27,24 +28,25 @@ const ld = {
 <Base title={title} description={description} type="article" image={kort} kort published={date} modified={updated} ld={ld}>
   <article class="wrap">
     {!entry.data.utenPamelding && <NewsletterForm kort="topp" />}
-    <p class="meta">
-      <time datetime={date.toISOString()}>{formatDate(date)}</time>
+    <p class="meta" data-pagefind-meta="type:Synspunkt">
+      <time datetime={date.toISOString()} data-pagefind-meta="dato">{formatDate(date)}</time>
       {updated && <> · oppdatert {formatDate(updated)}</>}
       {draft && <> · <strong>UTKAST</strong></>}
     </p>
-    <h1>{title}</h1>
-    <p class="lead">{description}</p>
+    <h1 data-pagefind-body>{title}</h1>
+    <p class="lead" data-pagefind-body>{description}</p>
     {image && (
       <figure class:list={["hero", { portrait: imagePortrait, bare: imageBare }]}>
         <img src={image} alt={imageAlt ?? ''} />
         {imageCredit && <figcaption class="meta">{imageCredit}</figcaption>}
       </figure>
     )}
-    <div class="prose"><Content /></div>
+    <div class="prose" data-pagefind-body><Content /></div>
     <Del href={href} title={title} text={description}><Lyspaere href={href} /></Del>
     {linkedin && <p class="meta">Først publisert på <a href={linkedin} target="_blank" rel="noopener">LinkedIn</a>.</p>}
     {tags.length > 0 && <p class="tags">{tags.map((t) => <span class="tag">{t}</span>)}</p>}
     {!entry.data.utenPamelding && <NewsletterForm />}
+    <Kommentarer href={href} />
   </article>
 </Base>
 <style>
