@@ -50,7 +50,7 @@ Men det finnes også et ubehagelig motargument, som [flere anmeldere](https://th
 
 Marriott skriver ikke med typisk engelsk understatement, men med glød og raseri. Tallene hans er dystre. Lesing for fornøyelsens skyld i USA har falt med rundt 40 prosent på tjue år, og over en tredel av britiske voksne sier de har sluttet å lese. Men han innrømmer selv at nedgangen startet med fjernsynet på 1950-tallet. Smarttelefonen er bare siste akt.
 
-Marriott skriver at internett blir mer og mer som fjernsyn. En hypotese han ikke er alene om, men samtidig er det et faktum at internett utvilsomt har først og fremst vært en seier for teksten og kunstig intelligens viser jo på en overbevisende måte at det faktisk er tilfellet. Uten de enorme tekstmengdene som internett har produsert de siste tretti årene hadde de svært potente språkmodellene vi har i dag, aldri sett dagens lys.
+Marriott skriver at internett blir mer og mer som fjernsyn. En hypotese han ikke er alene om, men samtidig er det et faktum at internett først og fremst har vært en seier for teksten og kunstig intelligens viser jo på en overbevisende måte at det faktisk er tilfellet. Uten de enorme tekstmengdene som internett har produsert de siste tretti årene hadde de svært potente språkmodellene vi har i dag, aldri sett dagens lys.
 
 Jeg er ikke alene om innvendingen. Anthony Gottlieb skriver i [Literary Review](https://literaryreview.co.uk/zombie-ipocalypse) at påstanden om at det tekstbaserte internettet «is dying now» er merkelig når KI produserer mer tekst enn noen gang. Helen Baxendale i [Education Next](https://www.educationnext.org/a-requiem-for-the-written-word-book-review-the-new-dark-ages-james-marriott/) mener boka tidvis leses som «a media theory of everything», som om skjermen var årsaken til alle samtidens plager.
 
@@ -68,7 +68,7 @@ Lena Lindgren, [kommentator i Morgenbladet](https://www.morgenbladet.no/ideer/de
 
 Marriott har levert en fengende appell for bokas kraft og en kraftig advarsel mot skjermens dominans. Evnen til langvarig, konsentrert lesing er verdt å forsvare, også for oss som er mer begeistret for digitale medier enn Marriott. Imidlertid er han nærsynt for skriftkulturens svake sider og de digitale medienes virkemåte og muligheter.
 
-Så sent som ved valget i Brasil tidligere i høst [demonstrerte venstresiden](https://www.theguardian.com/world/2026/oct/26/lula-victory-brazil-bolsonaro-analysis) at de kunne bruke sosiale medier på en svært effektiv og demokratisk måte for å vinne valget. På snaue tre uker fikk WhatsApp-kanalen [«Lulas hær»](https://klassekampen.no/artikkel/2026-11-21/lulas-haer-dag-for-dag) over ti millioner følgere og bidro til å snu valget i hans favør.
+Så sent som ved valget i Brasil tidligere i høst [demonstrerte venstresiden](https://www.theguardian.com/world/2026/oct/26/lula-victory-brazil-bolsonaro-analysis) at de kunne bruke sosiale medier på en svært effektiv og demokratisk måte for å vinne valget. På snaue tre uker fikk WhatsApp-kanalen [«Lulas hær»](https://klassekampen.no/artikkel/2026-11-21/lulas-haer-dag-for-dag) over ti millioner følgere og bidro til å snu valget i Lulas favør.
 
 I sum behandler Marriott skriftkulturen kjærlig som et historisk og samfunnsmessig prosjekt, mens han betrakter den digitale kulturen som en teknologisk skjebne.
 
