@@ -38,11 +38,11 @@ For 250 år siden herjet en smittsom lesefeber som spredte seg til alle samfunns
 
 Det var på 1700-tallet lesingen virkelig tok av. Marriott viser at det i Storbritannia kom rundt 6 000 bøker det første tiåret av århundret, og over 56 000 nye titler de siste ti årene. Lesingen spredte seg langt utenfor eliten, og romanen ble allemannseie.
 
-Marriott skriver at det antagelig vil være å gå for langt å gjenta Thomas Carlyle som på overbevisende måte hevdet at *«to invent the printing press was to make democracy inevitable»*, men vi er ikke i tvil om dette nettopp er bokas ånd. Bøker og boklesing tenderer til å gjøre samfunnet mer rasjonelt, mer preget av likhet og demokrati er Marriotts klare budskap.
+Marriott skriver at det antagelig vil være å gå for langt å gjenta Thomas Carlyle som på overbevisende måte hevdet at *«to invent the printing press was to make democracy inevitable»*, men vi er ikke i tvil om at dette nettopp er bokas ånd. Bøker og boklesing tenderer til å gjøre samfunnet mer rasjonelt, mer preget av likhet og demokrati, er Marriotts klare budskap.
 
 For ham er det ikke bare aviser og meningsbrytende medier som er viktige, men han trekker blant annet på Lynn Hunts forskning som bevis på at romanen skapte innlevelse i andre menneskers liv. Brevromaner som Samuel Richardsons «Pamela» og Rousseaus «Julie» lærte leserne å kjenne seg igjen i fremmede, og ifølge Hunt banet det vei for ideen om menneskerettigheter.
 
-I tillegg trekker Marriott på mange andre som er ute i samme ærend som Ong, Pinker og Habermas’ teori om den borgerlige offentlighet og styrken i det bedre argument. Denne delen er instruktiv og engasjerende, og jeg liker å tro at han har rett.
+I tillegg trekker Marriott på mange andre som er ute i samme ærend som Ong, blant dem Pinker og Habermas’ teori om den borgerlige offentlighet og styrken i det bedre argument. Denne delen er instruktiv og engasjerende, og jeg liker å tro at han har rett.
 
 Men det finnes også et ubehagelig motargument, som [flere anmeldere](https://theweek.com/culture-life/books/book-reviews-the-new-dark-ages) har pekt på: Mellomkrigstidens Tyskland var et av verdens mest lesende samfunn, og det stoppet ikke nazismen. Marriott har et svar: «Mein Kampf» var rotete prosa, det var Leni Riefenstahls film «Viljens triumf» som solgte budskapet. Det irrasjonelle trives best i bilder. Jeg er ikke overbevist. Nazistene visste også å bruke Gutenbergs oppfinnelse til sin fordel.
 
@@ -50,7 +50,7 @@ Men det finnes også et ubehagelig motargument, som [flere anmeldere](https://th
 
 Marriott skriver ikke med typisk engelsk understatement, men med glød og raseri. Tallene hans er dystre. Lesing for fornøyelsens skyld i USA har falt med rundt 40 prosent på tjue år, og over en tredel av britiske voksne sier de har sluttet å lese. Men han innrømmer selv at nedgangen startet med fjernsynet på 1950-tallet. Smarttelefonen er bare siste akt.
 
-Marriott skriver at internett blir mer og mer som fjernsyn. En hypotese han ikke er alene om, men samtidig er det et faktum at internett utvilsomt har først og fremst vært en seier for teksten og kunstig intelligens viser jo på en overbevisende måte at det faktisk er tilfellet. Uten de enorme tekstmengdene som internett har produsert de siste tretti årene hadde de svært potente språkmodellene vi har i dag, aldri sett dagens lys.
+Marriott skriver at internett blir mer og mer som fjernsyn. En hypotese han ikke er alene om, men samtidig er det et faktum at internett først og fremst har vært en seier for teksten og kunstig intelligens viser jo på en overbevisende måte at det faktisk er tilfellet. Uten de enorme tekstmengdene som internett har produsert de siste tretti årene, hadde de svært potente språkmodellene vi har i dag, aldri sett dagens lys.
 
 Jeg er ikke alene om innvendingen. Anthony Gottlieb skriver i [Literary Review](https://literaryreview.co.uk/zombie-ipocalypse) at påstanden om at det tekstbaserte internettet «is dying now» er merkelig når KI produserer mer tekst enn noen gang. Helen Baxendale i [Education Next](https://www.educationnext.org/a-requiem-for-the-written-word-book-review-the-new-dark-ages-james-marriott/) mener boka tidvis leses som «a media theory of everything», som om skjermen var årsaken til alle samtidens plager.
 
@@ -68,7 +68,7 @@ Lena Lindgren, [kommentator i Morgenbladet](https://www.morgenbladet.no/ideer/de
 
 Marriott har levert en fengende appell for bokas kraft og en kraftig advarsel mot skjermens dominans. Evnen til langvarig, konsentrert lesing er verdt å forsvare, også for oss som er mer begeistret for digitale medier enn Marriott. Imidlertid er han nærsynt for skriftkulturens svake sider og de digitale medienes virkemåte og muligheter.
 
-Så sent som ved valget i Brasil tidligere i høst [demonstrerte venstresiden](https://www.theguardian.com/world/2026/oct/26/lula-victory-brazil-bolsonaro-analysis) at de kunne bruke sosiale medier på en svært effektiv og demokratisk måte for å vinne valget. På snaue tre uker fikk WhatsApp-kanalen [«Lulas hær»](https://klassekampen.no/artikkel/2026-11-21/lulas-haer-dag-for-dag) over ti millioner følgere og bidro til å snu valget i hans favør.
+Så sent som ved valget i Brasil tidligere i høst [demonstrerte venstresiden](https://www.theguardian.com/world/2026/oct/26/lula-victory-brazil-bolsonaro-analysis) at de kunne bruke sosiale medier på en svært effektiv og demokratisk måte for å vinne valget. På snaue tre uker fikk WhatsApp-kanalen [«Lulas hær»](https://klassekampen.no/artikkel/2026-11-21/lulas-haer-dag-for-dag) over ti millioner følgere og bidro til å snu valget i Lulas favør.
 
 I sum behandler Marriott skriftkulturen kjærlig som et historisk og samfunnsmessig prosjekt, mens han betrakter den digitale kulturen som en teknologisk skjebne.
 
