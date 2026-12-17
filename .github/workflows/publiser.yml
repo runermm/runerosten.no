@@ -57,8 +57,10 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
 
-  # Sier fra (GitHub sender e-post når en jobb feiler) hvis morgenpubliseringen kom
-  # for sent, eller hvis nettstedet svarer med tomme sider etter publisering.
+  # Sier fra (GitHub sender e-post når en jobb feiler) hvis nettstedet svarer med tomme
+  # sider etter publisering. Forsinket morgenkjøring gir bare en advarsel i loggen, ikke
+  # e-post: GitHub forsinker planlagte kjøringer ofte med mange timer, og nettstedet blir
+  # likevel publisert riktig når kjøringen kommer.
   sjekk:
     needs: publiser
     runs-on: ubuntu-latest
@@ -82,9 +84,10 @@ jobs:
         run: |
           start=$(date -u +%s)
           plan=$(date -u -d "$(date -u -d @"$start" +%F) 05:17" +%s)
+          # Kjøring etter midnatt UTC hører til gårsdagens plan.
+          if [ "$start" -lt "$plan" ]; then plan=$(( plan - 86400 )); fi
           forsinkelse=$(( (start - plan) / 60 ))
           echo "Startet $forsinkelse minutter etter planen."
-          if [ "$forsinkelse" -gt 120 ] || [ "$forsinkelse" -lt 0 ]; then
-            echo "::error::Morgenpubliseringen startet $forsinkelse minutter for sent (GitHub forsinket den)."
-            exit 1
+          if [ "$forsinkelse" -gt 120 ]; then
+            echo "::warning::Morgenpubliseringen startet $forsinkelse minutter for sent (GitHub forsinket den). Nettstedet ble likevel publisert."
           fi
