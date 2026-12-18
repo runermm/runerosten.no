@@ -33,6 +33,8 @@ Følg `docs/LAG-DITT-EGET.md` steg for steg, og gjør det tekniske selv:
   (LinkedIn, Facebook, X, Bluesky, e-post, kopier lenke; telefonens delingsmeny på mobil).
 - Kommentarer: `src/components/Kommentarer.astro` viser Hyvor Talk under synspunkt og bokmeldinger når
   `KOMMENTARER.hyvorWebsiteId` i `src/config.ts` er fylt ut. Innlogging (e-post/Google), språk og moderering stilles i Hyvor-konsollen.
+- Besøksstatistikk: `src/components/Statistikk.astro` (i `Base.astro`) laster Cloudflare Web Analytics, GoatCounter eller
+  Plausible når `STATISTIKK` i `src/config.ts` er fylt ut. Bare i bygget nettsted, ikke i dev.
 - Søk: `src/pages/sok.astro` (lupe i menyen). Pagefind lager søkeindeks av synspunkt og bokmeldinger etter
   bygging (`astro.config.ts`); bare elementer med `data-pagefind-body` blir søkbare. Virker i `npm run preview`, ikke i dev.
 - `scripts/import-linkedin.mjs`: importerer LinkedIn-arkiv som utkast. `scripts/nullstill.mjs`: tømmer innhold.
