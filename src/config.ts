@@ -54,6 +54,17 @@ export const LYSPAERE = {
   endpoint: 'https://lyspaere.lyspaere.workers.dev', // f.eks. 'https://lyspaere.dittnavn.workers.dev'
 };
 
+// Besøksstatistikk uten informasjonskapsler. Fyll inn ÉN av dem (tom = ingen teller).
+// Kodene er ikke hemmelige: de står synlig i nettsidene.
+// - Cloudflare Web Analytics: dash.cloudflare.com → Analytics & Logs → Web Analytics → Add a site → kopier «token».
+// - GoatCounter: lag et nettsted på goatcounter.com og skriv inn kodenavnet (det før .goatcounter.com).
+// - Plausible: legg til domenet på plausible.io og skriv inn domenet (f.eks. 'runerosten.no').
+export const STATISTIKK = {
+  cloudflareToken: '5e692749bf7d4b03b66c89a3e4a4f603',
+  goatcounter: '',
+  plausible: '',
+};
+
 // Kommentarer under synspunkt og bokmeldinger via Hyvor Talk (https://talk.hyvor.com).
 // Lag et nettsted i Hyvor Talk-konsollen og skriv inn website-ID-en (et tall) her. Tom = ingen kommentarfelt.
 // Innlogging (e-post, Google), språk og moderering stilles inn i konsollen, ikke her.
