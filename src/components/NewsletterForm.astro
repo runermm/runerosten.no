@@ -6,6 +6,8 @@ const { compact = false, kort } = Astro.props;
 const formId = NEWSLETTER.kitFormId;
 const action = `https://app.kit.com/forms/${formId}/subscriptions`;
 const inputId = kort ? `nl-email-${kort}` : 'nl-email';
+// Hvor på siden skjemaet står. Sendes til Kit sammen med sideadressen, så du ser i Kit hvor hver abonnent meldte seg på.
+const plassering = kort ?? 'bunn';
 ---
 {kort && !formId ? null : (
 <section class:list={['newsletter', { compact, kort: !!kort, [`kort-${kort}`]: !!kort }]}>
@@ -17,6 +19,7 @@ const inputId = kort ? `nl-email-${kort}` : 'nl-email';
   )}
   {formId && kort ? (
     <form action={action} method="post" data-kit-form>
+      <input type="hidden" name="referrer" data-plassering={plassering} />
       <div class="pille">
         <label for={inputId} class="kort-t">Ukentlig nyhetsbrev</label>
         <input id={inputId} type="email" name="email_address" required placeholder="din e-post" autocomplete="email" />
@@ -26,6 +29,7 @@ const inputId = kort ? `nl-email-${kort}` : 'nl-email';
     </form>
   ) : formId ? (
     <form action={action} method="post" data-kit-form>
+      <input type="hidden" name="referrer" data-plassering={plassering} />
       <label for={inputId} class="sr-only">E-postadresse</label>
       <input id={inputId} type="email" name="email_address" required placeholder="din@epost.no" autocomplete="email" />
       <button type="submit">Meld meg på</button>
@@ -77,6 +81,20 @@ const inputId = kort ? `nl-email-${kort}` : 'nl-email';
 
 <script>
   // Sender påmeldingen i bakgrunnen, så leseren blir på siden.
+  // Fortell Kit hvor påmeldingen skjer: sideadressen, hvor leseren kom fra (utm_source) og hvor på siden
+  // skjemaet står (utm_content). Kit viser dette under «Attribution» hos hver abonnent.
+  const fra = (() => {
+    try { return document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, '') : ''; } catch { return ''; }
+  })();
+  document.querySelectorAll<HTMLInputElement>('input[data-plassering]').forEach((felt) => {
+    const url = new URL(location.href);
+    url.hash = '';
+    if (!url.searchParams.has('utm_source')) url.searchParams.set('utm_source', fra && fra !== location.hostname ? fra : 'direkte');
+    url.searchParams.set('utm_medium', 'skjema');
+    url.searchParams.set('utm_content', felt.dataset.plassering!);
+    felt.value = url.href;
+  });
+
   document.querySelectorAll<HTMLFormElement>('form[data-kit-form]').forEach((form) => {
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
