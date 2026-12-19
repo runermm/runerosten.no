@@ -5,7 +5,7 @@ import NewsletterForm from '../../components/NewsletterForm.astro';
 import Lyspaere from '../../components/Lyspaere.astro';
 import Del from '../../components/Del.astro';
 import Kommentarer from '../../components/Kommentarer.astro';
-import { SITE } from '../../config';
+import { SITE, NEWSLETTER } from '../../config';
 import { getArtikler, formatDate } from '../../lib';
 
 export async function getStaticPaths() {
@@ -42,10 +42,11 @@ const ld = {
       </figure>
     )}
     <div class="prose" data-pagefind-body><Content /></div>
+    {!entry.data.utenPamelding && NEWSLETTER.midtEtterAvsnitt > 0 && <NewsletterForm kort="midt" />}
+    {!entry.data.utenPamelding && <NewsletterForm etter />}
     <Del href={href} title={title} text={description}><Lyspaere href={href} /></Del>
     {linkedin && <p class="meta">Først publisert på <a href={linkedin} target="_blank" rel="noopener">LinkedIn</a>.</p>}
     {tags.length > 0 && <p class="tags">{tags.map((t) => <span class="tag">{t}</span>)}</p>}
-    {!entry.data.utenPamelding && <NewsletterForm />}
     <Kommentarer href={href} />
   </article>
 </Base>

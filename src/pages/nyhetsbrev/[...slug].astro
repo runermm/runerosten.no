@@ -18,6 +18,7 @@ const { nr, title, description, date, image, draft } = entry.data;
 ---
 <Base title={utgaveNavn(nr, title)} description={description ?? title} type="article" image={image}>
   <article class="wrap">
+    <NewsletterForm kort="topp" />
     <p class="meta">
       <a href="/nyhetsbrev/">Nyhetsbrev</a> · <time datetime={date.toISOString()}>{formatDate(date)}</time>
       {draft && <> · <strong>UTKAST</strong></>}
@@ -25,7 +26,7 @@ const { nr, title, description, date, image, draft } = entry.data;
     <h1>{utgaveNavn(nr, title)}</h1>
     {description && <p class="lead">{description}</p>}
     <div class="prose"><Content /></div>
-    <NewsletterForm />
+    <NewsletterForm utenSiste />
     <nav class="meta naboer" aria-label="Andre utgaver">
       {eldre ? <a href={`/nyhetsbrev/${eldre.id}/`}>← Rune #{eldre.data.nr}</a> : <span></span>}
       <a href="/nyhetsbrev/">Alle utgaver</a>

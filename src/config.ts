@@ -27,6 +27,17 @@ export const NEWSLETTER = {
   // Vises øverst når leseren kommer tilbake fra bekreftelsen (sett «https://dittdomene/?confirm» som
   // adressen etter bekreftelse i Kit).
   confirmMessage: 'Takk for at du følger meg! Nyhetsbrevet kommer hver fredag morgen. Hold ut!',
+  // Tekstene i påmeldingsboksen. «etter» brukes rett under en artikkel eller bokmelding.
+  // bevis: hvor mange som allerede får brevet (oppdater av og til, eller sett '' for å skjule).
+  tekst: {
+    tittel: 'Ett brev hver fredag morgen',
+    ingress: 'Nye synspunkter, bokmeldinger og det jeg har lest og hørt på i uka som gikk.',
+    etterTittel: 'Likte du dette?',
+    etterIngress: 'Hver fredag morgen sender jeg nye tekster som denne, og det jeg har lest og hørt på i uka som gikk.',
+    bevis: 'Over 100 lesere får det allerede. Gratis, og du melder deg av med ett klikk.',
+  },
+  // Lange tekster (minst så mange avsnitt) får også en liten påmelding midt i teksten. 0 = av.
+  midtEtterAvsnitt: 10,
 };
 
 // Leseliste fra Readwise Reader: alt med taggen under.

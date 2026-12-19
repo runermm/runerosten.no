@@ -7,7 +7,7 @@ import Lyspaere from '../../components/Lyspaere.astro';
 import BookCover from '../../components/BookCover.astro';
 import Del from '../../components/Del.astro';
 import Kommentarer from '../../components/Kommentarer.astro';
-import { SITE } from '../../config';
+import { SITE, NEWSLETTER } from '../../config';
 import { boker } from '../../bokhylle';
 import { getAnmeldelser, formatDate } from '../../lib';
 
@@ -63,10 +63,11 @@ const ld = {
     </div>
 
     <div class="prose" data-pagefind-body><Content /></div>
+    {NEWSLETTER.midtEtterAvsnitt > 0 && <NewsletterForm kort="midt" />}
+    <NewsletterForm etter />
     <Del href={href} title={d.headline ?? `${d.title} av ${d.bookAuthor}`} text={d.description}><Lyspaere href={href} /></Del>
     {d.linkedin && <p class="meta">Først publisert på <a href={d.linkedin} target="_blank" rel="noopener">LinkedIn</a>.</p>}
     {d.bokelskere && <p class="meta">Også publisert på <a href={d.bokelskere} target="_blank" rel="noopener">bokelskere.no</a>.</p>}
-    <NewsletterForm />
     <Kommentarer href={href} />
   </article>
 </Base>

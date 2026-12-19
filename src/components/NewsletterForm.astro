@@ -1,18 +1,23 @@
 ---
 import { NEWSLETTER } from '../config';
-// kort = kompakt variant: «topp» (øverst på forsiden), «mobil» eller «pc» (vises bare på den skjermtypen), «tekst» (inne i en artikkel)
-interface Props { compact?: boolean; kort?: 'topp' | 'mobil' | 'pc' | 'tekst' }
-const { compact = false, kort } = Astro.props;
+import { getNyhetsbrev, utgaveNavn } from '../lib';
+// kort = kompakt variant: «topp» (øverst på forsiden), «mobil» eller «pc» (vises bare på den skjermtypen), «tekst» (inne i en artikkel),
+// «midt» (flyttes automatisk inn midt i lange tekster, se under).
+// etter = boksen står rett etter en artikkel/bokmelding. utenSiste = ikke vis lenken til siste utgave.
+interface Props { compact?: boolean; kort?: 'topp' | 'mobil' | 'pc' | 'tekst' | 'midt'; etter?: boolean; utenSiste?: boolean }
+const { compact = false, kort, etter = false, utenSiste = false } = Astro.props;
+const siste = !kort && !utenSiste ? (await getNyhetsbrev()).find((u) => !u.data.draft) : undefined;
 const formId = NEWSLETTER.kitFormId;
 const action = `https://app.kit.com/forms/${formId}/subscriptions`;
 const inputId = kort ? `nl-email-${kort}` : 'nl-email';
 ---
 {kort && !formId ? null : (
-<section class:list={['newsletter', { compact, kort: !!kort, [`kort-${kort}`]: !!kort }]}>
+<section class:list={['newsletter', { compact, kort: !!kort, [`kort-${kort}`]: !!kort }]} data-pagefind-ignore
+  hidden={kort === 'midt'} data-midt={kort === 'midt' ? NEWSLETTER.midtEtterAvsnitt : undefined}>
   {!kort && (
     <>
-      <h2>Få nye tekster på e-post</h2>
-      <p>Hver fredag morgen: nye synspunkter, bokmeldinger og det jeg har lest og hørt på. Ingen spam, og du kan melde deg av når som helst.</p>
+      <h2>{etter ? NEWSLETTER.tekst.etterTittel : NEWSLETTER.tekst.tittel}</h2>
+      <p>{etter ? NEWSLETTER.tekst.etterIngress : NEWSLETTER.tekst.ingress} {NEWSLETTER.tekst.bevis}</p>
     </>
   )}
   {formId && kort ? (
@@ -33,6 +38,9 @@ const inputId = kort ? `nl-email-${kort}` : 'nl-email';
     </form>
   ) : (
     <p class="todo">Påmeldingen er ikke aktivert ennå. Sett <code>kitFormId</code> i <code>src/config.ts</code>.</p>
+  )}
+  {formId && siste && (
+    <p class="siste">Usikker? <a href={`/nyhetsbrev/${siste.id}/`}>Les siste utgave først: {utgaveNavn(siste.data.nr, siste.data.title)}</a></p>
   )}
 </section>
 )}
@@ -69,13 +77,24 @@ const inputId = kort ? `nl-email-${kort}` : 'nl-email';
   .kort button { flex: none; border-radius: 999px; padding: 0.4rem 0.9rem; font-size: 0.9rem; white-space: nowrap; }
   .kort .status { margin: 0.4rem 0 0 0.9rem; font-size: 0.9rem; }
   .kort-pc { margin: 2rem 0 0; max-width: 32rem; }
-  .kort-tekst { margin: 1.25rem 0; max-width: 32rem; font-size: 1rem; }
+  .kort-tekst, .kort-midt { margin: 1.5rem 0; max-width: 32rem; font-size: 1rem; }
+  .kort-midt[hidden] { display: none; }
+  .siste { margin: 0.9rem 0 0; font-family: var(--sans); font-size: 0.9rem; }
   @media (min-width: 34.01rem) { .kort-mobil { display: none; } }
   @media (max-width: 34rem) { .kort-pc { display: none; } }
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 </style>
 
 <script>
+  // «midt»: flytt den lille påmeldingen inn midt i teksten, men bare i lange tekster.
+  document.querySelectorAll<HTMLElement>('[data-midt]').forEach((boks) => {
+    const prose = boks.closest('article')?.querySelector('.prose');
+    const avsnitt = prose ? [...prose.querySelectorAll(':scope > p')] : [];
+    if (avsnitt.length < Number(boks.dataset.midt)) return boks.remove();
+    avsnitt[Math.floor(avsnitt.length / 2) - 1].after(boks);
+    boks.hidden = false;
+  });
+
   // Sender påmeldingen i bakgrunnen, så leseren blir på siden.
   document.querySelectorAll<HTMLFormElement>('form[data-kit-form]').forEach((form) => {
     form.addEventListener('submit', async (e) => {

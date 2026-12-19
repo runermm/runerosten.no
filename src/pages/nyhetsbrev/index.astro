@@ -11,7 +11,7 @@ const utgaver = await getNyhetsbrev();
   <div class="wrap">
     <h1>Nyhetsbrev</h1>
     <p class="lead">Nyhetsbrevet kommer hver fredag morgen, med nye synspunkter, bokmeldinger og det jeg har lest, hørt på og tenkt på i uka som gikk.</p>
-    <NewsletterForm />
+    <NewsletterForm utenSiste />
 
     <div class="section-head"><h2>Tidligere utgaver</h2></div>
     {utgaver.length > 0 ? (
