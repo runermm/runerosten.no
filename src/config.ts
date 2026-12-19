@@ -60,7 +60,7 @@ export const LYSPAERE = {
 // - GoatCounter: lag et nettsted på goatcounter.com og skriv inn kodenavnet (det før .goatcounter.com).
 // - Plausible: legg til domenet på plausible.io og skriv inn domenet (f.eks. 'runerosten.no').
 export const STATISTIKK = {
-  cloudflareToken: '',
+  cloudflareToken: '5e692749bf7d4b03b66c89a3e4a4f603',
   goatcounter: '',
   plausible: '',
 };
