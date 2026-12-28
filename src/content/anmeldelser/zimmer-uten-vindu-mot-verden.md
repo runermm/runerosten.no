@@ -28,7 +28,7 @@ I årets bok, *Grundlæggeren*, gjenbruker han grepet fra *Trollmannen fra Kreml
 
 Bokas dreiepunkt er selskapet Panoptik, en virksomhet som i likhet med Thiels Palantir tilbyr nasjonalstater data- og overvåkningstjenester til bruk innen politi, forsvar, etterretning og samfunnsplanlegging. Navnet spiller på panoptikon, den engelske opplysningsfilosofen Jeremy Benthams fengselskonstruksjon hvor en vakt kan overvåke alle fangene uten at de selv vet om de blir iakttatt. Den franske filosofen Michel Foucault brukte det samme begrepet for å beskrive selvdisiplineringen som han mener kjennetegner det moderne samfunnet.
 
-I *Grundlæggeren* overlates ikke befolkningen bare til å disiplinere seg selv. Panoptik lover å gjennomlyse samfunnet, varsle myndigheter og kunder om kommende hendelser og foreslå mulige tiltak. Zimmer gremmes over at kundene ikke uten videre gjør som teknologien sier, men tillater seg å gjøre egne vurderinger og ta egne beslutninger.
+I *Grundlæggeren* overlates ikke befolkningen bare til å disiplinere seg selv. Panoptik lover å gjennomlyse samfunnet, varsle myndigheter og kunder om kommende hendelser og foreslå mulige tiltak. Zimmer gremmes over at kundene ikke uten videre gjør som teknologien sier, men tillater seg å gjøre [egne vurderinger](/anmeldelser/datakraft-vs-dommekraft/) og ta egne beslutninger.
 
 ## Salazars fiksjon – politikernes realitet?
 
