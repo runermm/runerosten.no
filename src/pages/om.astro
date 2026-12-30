@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
 import { SITE } from '../config';
 // E-postadressen settes sammen i nettleseren, så den er vanskeligere for spamroboter å høste.
 const [mailUser, mailDomain] = (SITE.email ?? '').split('@');
@@ -11,13 +12,26 @@ const karriere = [
   { år: '2007–2010', rolle: 'Daglig leder', sted: 'Nettby', tekst: 'Norges største sosiale nettverk, med nær en million medlemmer – før Facebook tok over.' },
   { år: '1997–2007', rolle: 'Utviklingssjef, deretter redaktør og daglig leder', sted: 'Dagbladet.no', tekst: 'Fra underskudd til tosifret millionoverskudd, og «Årets nettavis» i 2007.' },
   { år: '1995–1997', rolle: 'Internettpionér', sted: 'Origo og Sol.no', tekst: 'Med på å lansere noen av landets første internettportaler.' },
+  { år: '1993', rolle: 'Student', sted: 'Universitetet i Oslo', tekst: 'Så Mosaic og bestemte meg for å skrive hovedoppgave om internett.' },
+];
+
+const startHer = [
+  { href: '/artikler/ki-skammen/', tittel: 'KI-skammen', tekst: 'Hvorfor vi skammer oss når maskinen skriver e-posten bedre enn oss.' },
+  { href: '/artikler/fra-nygaard-til-nvidia/', tittel: 'Fra Nygaard og Nansen til Jensen og Nvidia', tekst: 'Norge hentet forfatterne hjem fra København. Nå bør vi gjøre det samme med kunstig intelligens.' },
+  { href: '/anmeldelser/gutenbergs-siste-lesere/', tittel: 'Gutenbergs siste lesere?', tekst: 'Om James Marriotts «The New Dark Ages» og hva vi mister når vi slutter å lese.' },
+  { href: '/artikler/gjenvinn-kontrollen-tilbake-til-hjemmesiden/', tittel: 'Gjenvinn kontrollen: Tilbake til hjemmesiden!', tekst: 'Hvorfor jeg bygde mitt eget nettsted da LinkedIn ville ha betalt.' },
 ];
 ---
 <Base title="Om" description="Rune Røsten skriver om kunstig intelligens, teknologi, medier og bøker.">
   <article class="wrap">
-    <h1>Om meg</h1>
-    <p class="lead"><a href="https://www.morgenbladet.no/kultur/liker-de-ikke-a-skrive-har-de-ikke-tid/10641702" rel="noopener">Morgenbladet mener</a> digital humaniora har vært en liten, sær avkrok som nå har rykket inn i sentrum av det litterære feltet. Jeg mente forflytningen skjedde for 30 år siden, da jeg skulle skrive hovedoppgave om «Internett i medieteoretisk og -historisk perspektiv».</p>
-    <p class="lead">Siden har jeg jobbet med internett i Norge, som redaktør, leder, investor og strateg. Her skriver jeg om det jeg har lært, og om det jeg leser.</p>
+    <h1>Utdannet filosof, medieviter og digital humanist</h1>
+    <p class="lead">Jeg har jobbet med internett og digitalisering i 30 år. Her skriver jeg om det jeg leser og det jeg lurer på. Noe å tenke på hver fredag morgen.</p>
+    <NewsletterForm kort="topp" />
+
+    <div class="prose">
+      <p>Høsten 1993 så jeg nettleseren Mosaic for første gang. Jeg lever i det øyeblikket fremdeles.</p>
+      <p>Jeg skrev hovedoppgave om internett, som jeg mente ville bli det neste massemediet. Siden har jeg vært redaktør, leder, investor og strateg. Nå leder jeg KI-Laben i Cappelen Damm, og mye av det jeg opplevde den gangen, skjer igjen.</p>
+    </div>
 
     <figure class="portrett">
       <img src="/bilder/rune-portrett.jpg" alt="Portrett av Rune Røsten i blå genser, utendørs i bylys." width="1400" height="934" />
@@ -27,11 +41,12 @@ const karriere = [
     <div class="prose">
       <blockquote>«Yrkesveien til mannen som sitter foran meg er som en komprimert idéhistorie over internetts utvikling.»<br /><span class="meta">— Morgenbladet</span></blockquote>
 
-      <p>Karrieren min startet på Origo og Sol.no i internettets første år. Siden har jeg ledet Dagbladet.no og Nettby, bygget opp Schibsted Ventures i Norge, og de siste årene vært strategidirektør i Aschehoug, med ansvar for hvordan et av landets eldste forlagshus skal møte kunstig intelligens. Nå er jeg engasjert som prosjektleder for KI-Laben i Cappelen Damm.</p>
+      <h2>Start her</h2>
+      <ul class="start">
+        {startHer.map((t) => <li><a href={t.href}>{t.tittel}</a><p>{t.tekst}</p></li>)}
+      </ul>
 
-      <p>Bakgrunnen min er medievitenskap, filosofi og data for humanister fra NTNU og Universitetet i Oslo. Jeg er opptatt av hvordan teknologien virker og hva den gjør med oss.</p>
-
-      <h2>Kort om veien hit</h2>
+      <h2>Veien hit</h2>
     </div>
 
     <ol class="timeline">
@@ -47,12 +62,12 @@ const karriere = [
     </ol>
 
     <div class="prose">
-      <p>Jeg holder jevnlig foredrag om kunstig intelligens, gründerskap og teknologiens kulturelle konsekvenser, senest på NHH Executive. Når jeg ikke leser eller skriver, er jeg ofte å finne på sykkelen, både i skogen og på landeveien.</p>
+      <p>Jeg har studert medievitenskap, filosofi og data for humanister ved NTNU og Universitetet i Oslo.</p>
+
+      <h2>Foredrag og kontakt</h2>
+      <p>Jeg holder jevnlig foredrag om kunstig intelligens, gründerskap og teknologiens kulturelle konsekvenser, senest på NHH Executive. Vil du ha meg til å snakke hos dere, foreslå et samarbeid eller bare ta en prat, er du velkommen til å skrive.</p>
 
       {(SITE.email || SITE.linkedin) && (
-        <>
-          <h2>Kontakt</h2>
-          <p>Vil du ta kontakt, for et foredrag, et samarbeid eller bare en prat, er du velkommen til å skrive.</p>
           <ul class="contact">
             {SITE.email && (
               <li><span class="label">E-post</span> <a class="mail" data-u={mailUser} data-d={mailDomain} href="#">{mailUser} (at) {mailDomain}</a></li>
@@ -61,9 +76,11 @@ const karriere = [
               <li><span class="label">LinkedIn</span> <a href={SITE.linkedin} rel="me noopener">{SITE.linkedin.replace(/^https?:\/\/(www\.)?/, '')}</a></li>
             )}
           </ul>
-        </>
       )}
+      <p>Når jeg ikke leser eller skriver, er jeg ofte å finne på sykkelen, både i skogen og på landeveien.</p>
     </div>
+
+    <NewsletterForm />
 
     <script>
       document.querySelectorAll<HTMLAnchorElement>('a.mail').forEach((a) => {
@@ -76,6 +93,10 @@ const karriere = [
 </Base>
 
 <style>
+  .start { list-style: none; padding: 0; margin: 0.5rem 0 2.5rem; }
+  .start li { padding: 0.8rem 0; border-bottom: 1px solid var(--border); }
+  .start a { font-weight: 600; }
+  .start p { margin: 0.2rem 0 0; font-size: 1rem; line-height: 1.55; color: var(--muted); }
   .timeline { list-style: none; padding: 0; margin: 1rem 0 2.5rem; border-left: 2px solid var(--border); }
   .timeline li { display: grid; grid-template-columns: 6.5rem 1fr; gap: 1rem; padding: 0 0 1.4rem 1.25rem; position: relative; }
   .timeline li::before { content: ''; position: absolute; left: -0.42rem; top: 0.55rem; width: 0.7rem; height: 0.7rem;
