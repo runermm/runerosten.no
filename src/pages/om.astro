@@ -7,13 +7,13 @@ const [mailUser, mailDomain] = (SITE.email ?? '').split('@');
 
 const karriere = [
   { år: '2027–', rolle: 'Leder', sted: 'Lære AS', tekst: '' },
-  { år: '2026', rolle: 'Prosjektleder, KI-Laben', sted: 'Cappelen Damm', tekst: 'Utforsker bruk av kunstig intelligens i forlagshuset.' },
+  { år: '2026–2027', rolle: 'Prosjektleder, KI-Laben', sted: 'Cappelen Damm', tekst: 'Utforsker bruk av kunstig intelligens i forlagshuset.' },
   { år: '2023–2026', rolle: 'Strategidirektør', sted: 'Aschehoug', tekst: 'Strategi, forretningsutvikling og digital transformasjon, med vekt på kunstig intelligens. Styremedlem i Allvit og Bokbasen, styreleder i Fabel.' },
   { år: '2011–2023', rolle: 'Leder, Schibsted Ventures Norge', sted: 'Schibsted', tekst: 'Var med på å etablere og ledet et av landets fremste corporate venture-miljøer. Investerte i Tibber, Firi, Dintero, Homely, FundingPartner og mange flere.' },
   { år: '2007–2010', rolle: 'Daglig leder', sted: 'Nettby', tekst: 'Norges største sosiale nettverk, med nær en million medlemmer – før Facebook tok over.' },
   { år: '1997–2007', rolle: 'Utviklingssjef, deretter redaktør og daglig leder', sted: 'Dagbladet.no', tekst: 'Fra underskudd til tosifret millionoverskudd, og «Årets nettavis» i 2007.' },
   { år: '1995–1997', rolle: 'Internettpionér', sted: 'Origo og Sol.no', tekst: 'Med på å lansere noen av landets første internettportaler.' },
-  { år: '1990–1995', rolle: 'Student', sted: 'NTNU og UiO', tekst: 'Studerte medievitenskap, filosofi og data for humanister. Tok i bruk Mosaic og planla hovedoppgave om internett.' },
+  { år: '1990–1995', rolle: 'Student', sted: 'NTNU og UiO', tekst: 'Studerte medievitenskap, filosofi og EDB for humanister. Tok i bruk nettleseren Mosaic, lærte meg HTML og gikk i gang med hovedoppgave om internett.' },
 ];
 
 const startHer = [
@@ -27,7 +27,7 @@ const startHer = [
   <article class="wrap">
     <h1>Teknolog, filosof og medieviter</h1>
     <div class="intro">
-      <p class="lead">Jeg har jobbet tre tiår med internett og digitalisering i noen av Norges største medie- og forlagsvirksomheter. Her skriver jeg om det jeg leser og det jeg lurer på. Nyhetsbrev med noe å tenke på publiseres hver fredag morgen.</p>
+      <p class="lead">Jeg har jobbet tre tiår med internett og digitalisering i noen av Norges største medie- og forlagsvirksomheter, Sol.no, Dagbladet.no, Nettby, Schibsted og Aschehoug. Her skriver jeg om det jeg leser og det jeg lurer på. Nyhetsbrev med noe å tenke på publiseres hver fredag morgen. Det er plass til flere abonnenter.</p>
       <figure class="portrett">
         <img src="/bilder/rune-portrett.jpg" alt="Portrett av Rune Røsten i blå genser, utendørs i bylys." width="1400" height="934" />
         <figcaption class="meta">Foto: <a href="https://www.instagram.com/gundersenogmeg/" rel="noopener">@gundersenogmeg</a></figcaption>
@@ -36,19 +36,21 @@ const startHer = [
     <NewsletterForm kort="topp" />
 
     <div class="prose">
-      <p>Høsten 1993 tok jeg i bruk Mosaic, den første grafiske nettleseren som slo gjennom. Verden har ikke vært den samme siden og jeg prøver fremdeles å forstå konsekvensene.</p>
-      <p>Jeg skulle skrive hovedoppgave om internett og argumentere for at det ville bli det neste store massemediet. Siden har jeg vært redaktør, leder, investor og strateg. Høsten 2026 ledet jeg KI-Laben i Cappelen Damm og startet samtidig opp runerosten.no. Du kan lese hvorfor jeg lagde mitt eget nettsted i <a href="/artikler/gjenvinn-kontrollen-tilbake-til-hjemmesiden/">Gjenvinn kontrollen: Tilbake til hjemmesiden!</a> Fra januar 2027 er jeg leder for Lære AS, men fortsetter som intellektuell enmannshær, som fremmer teknologisk tvisyn.</p>
+      <p>🌐 Høsten 1993 fikk jeg prøve Mosaic, den første grafiske nettleseren, som noen av de første i Norge. Verden har ikke vært den samme siden, og jeg prøver fremdeles å forstå hvor dette bærer hen.</p>
+      <p>🎓 I 1995 skulle jeg skrive hovedoppgave i medievitenskap om internett og argumentere for at det ville bli det neste store massemediet. Siden har jeg vært redaktør, leder, investor og strateg og vært med på å forme internett i Norge.</p>
+      <p>🧪 Høsten 2026 ledet jeg KI-Laben i Cappelen Damm og startet samtidig opp runerosten.no. Du kan lese hvorfor jeg lagde mitt eget nettsted i <a href="/artikler/gjenvinn-kontrollen-tilbake-til-hjemmesiden/">Gjenvinn kontrollen: Tilbake til hjemmesiden!</a></p>
+      <p>🧭 Fra januar 2027 er jeg leder for Lære AS og fortsetter som intellektuell enmannshær, som fremmer teknologisk tvisyn med mer i det ukentlige nyhetsbrevet.</p>
     </div>
 
     <div class="prose">
       <blockquote>«Yrkesveien til mannen som sitter foran meg er som en komprimert idéhistorie over internetts utvikling.»<br /><span class="meta">— Morgenbladet</span></blockquote>
 
-      <h2>Start her</h2>
+      <h2>📚 Start her</h2>
       <ul class="start">
         {startHer.map((t) => <li><a href={t.href}>{t.tittel}</a><p>{t.tekst}</p></li>)}
       </ul>
 
-      <h2>Veien hit</h2>
+      <h2>🛤️ Veien hit</h2>
     </div>
 
     <ol class="timeline">
@@ -64,8 +66,8 @@ const startHer = [
     </ol>
 
     <div class="prose">
-      <h2>Foredrag og kontakt</h2>
-      <p>Jeg holder jevnlig foredrag om kunstig intelligens, gründerskap og teknologiens kulturelle konsekvenser, senest på NHH Executive. Vil du ha meg til å snakke hos dere, foreslå et samarbeid eller bare ta en prat, er du velkommen til å skrive.</p>
+      <h2>🎤 Foredrag og kontakt</h2>
+      <p>Jeg holder jevnlig foredrag om kunstig intelligens, gründerskap og teknologiens kulturelle konsekvenser, senest på NHH Executive. Vil du ha meg til et foredrag, foreslå et samarbeid, har tips til noe jeg kan skrive om eller bare ta en prat, er du velkommen til å ta kontakt.</p>
 
       {(SITE.email || SITE.linkedin) && (
           <ul class="contact">
@@ -77,7 +79,7 @@ const startHer = [
             )}
           </ul>
       )}
-      <p>Når jeg ikke leser eller skriver, er jeg ofte å finne på sykkelen, både i skogen og på landeveien.</p>
+      <p>🚴 Når jeg ikke leser eller skriver, er jeg ofte å finne på sykkelen, både i skogen og på landeveien. Vil du ha forslag til sti-, gravel- eller landeveisturer i Oslo-området, så har jeg mange gode tips å dele, inkludert de beste stoppestedene.</p>
     </div>
 
     <NewsletterForm />
