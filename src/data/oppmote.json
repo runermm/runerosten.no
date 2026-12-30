@@ -7,6 +7,24 @@
   },
   "events": [
     {
+      "type": "sykkel",
+      "title": "Veldig fint helt til det ble bråglatt 😳",
+      "date": "2026-12-27",
+      "detail": "70 km",
+      "image": "/bilder/oppmote/21486048947.jpg",
+      "url": "https://www.strava.com/activities/21486048947",
+      "stravaId": "21486048947"
+    },
+    {
+      "type": "sykkel",
+      "title": "Sesongstart i motvind, pissregn og stormkast",
+      "date": "2026-12-26",
+      "detail": "71 km",
+      "image": "/bilder/oppmote/21474051683.jpg",
+      "url": "https://www.strava.com/activities/21474051683",
+      "stravaId": "21474051683"
+    },
+    {
       "type": "ski",
       "title": "Ring på ring på Ringkollen",
       "date": "2026-12-13",
