@@ -1,6 +1,6 @@
 ---
 title: "Blir vi alle dumme nordmenn?"
-description: "Mennesker er så dumme. Men hvis det går bra, blir hele verden som Norge, sånn cirka. Det sa Metas KI-sjef, Alexandr Wang, ifølge New York Times. Når gapet mellom det tekgründerne lager, og det de kan ta ansvar for, blir stort nok, er det slikt vi får høre. Det blir ikke riktigere av det."
+description: "«We’re such retards. Humans are so stupid.» Men hvis det går bra med KI, blir hele verden som Norge, sånn cirka. Det sa Metas KI-sjef, Alexandr Wang, ifølge New York Times. Når gapet mellom det tekgründerne lager, og det de kan ta ansvar for, blir stort nok, er det slikt vi får høre. Det blir ikke riktigere av det."
 date: 2026-12-30
 image: /bilder/artikler/blir-vi-alle-dumme-nordmenn.jpg
 imagePortrait: true
@@ -9,8 +9,6 @@ imageCredit: "Alexandr Wang. Foto: Meta Platforms, Inc. / Wikimedia Commons (CC 
 tags: [ki]
 draft: false
 ---
-
-«We’re such retards. Humans are so stupid. A.I. is definitely going to be better at building businesses than humans.»
 
 Opptaket som [New York Times](https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.b1E.g_-m.sajhQXAgRiSG&smid=url-share) har fått tak i, er fra en lukket samling i sommer for gründere i Silicon Valley. Alexandr Wang er 29 år og håndplukket av Mark Zuckerberg til å lede Meta i KI-kappløpet. Selskapet han grunnla, Scale AI, har spesialisert seg på å produsere menneskeskapte data og har levert tjenester til ledende KI-selskaper som OpenAI, Google og Meta.
 
