@@ -6,31 +6,32 @@ import { SITE } from '../config';
 const [mailUser, mailDomain] = (SITE.email ?? '').split('@');
 
 const karriere = [
-  { år: '2026–', rolle: 'Prosjektleder, KI-Laben', sted: 'Cappelen Damm', tekst: 'Utforsker bruk av kunstig intelligens i forlagshuset.' },
+  { år: '2027–', rolle: 'Leder', sted: 'Lære AS', tekst: '' },
+  { år: '2026', rolle: 'Prosjektleder, KI-Laben', sted: 'Cappelen Damm', tekst: 'Utforsker bruk av kunstig intelligens i forlagshuset.' },
   { år: '2023–2026', rolle: 'Strategidirektør', sted: 'Aschehoug', tekst: 'Strategi, forretningsutvikling og digital transformasjon, med vekt på kunstig intelligens. Styremedlem i Allvit og Bokbasen, styreleder i Fabel.' },
   { år: '2011–2023', rolle: 'Leder, Schibsted Ventures Norge', sted: 'Schibsted', tekst: 'Var med på å etablere og ledet et av landets fremste corporate venture-miljøer. Investerte i Tibber, Firi, Dintero, Homely, FundingPartner og mange flere.' },
   { år: '2007–2010', rolle: 'Daglig leder', sted: 'Nettby', tekst: 'Norges største sosiale nettverk, med nær en million medlemmer – før Facebook tok over.' },
   { år: '1997–2007', rolle: 'Utviklingssjef, deretter redaktør og daglig leder', sted: 'Dagbladet.no', tekst: 'Fra underskudd til tosifret millionoverskudd, og «Årets nettavis» i 2007.' },
   { år: '1995–1997', rolle: 'Internettpionér', sted: 'Origo og Sol.no', tekst: 'Med på å lansere noen av landets første internettportaler.' },
-  { år: '1993', rolle: 'Student', sted: 'Universitetet i Oslo', tekst: 'Så Mosaic og bestemte meg for å skrive hovedoppgave om internett.' },
+  { år: '1993', rolle: 'Student', sted: 'Universitetet i Oslo', tekst: 'Tok i bruk Mosaic og planla hovedoppgave om internett.' },
 ];
 
 const startHer = [
+  { href: '/anmeldelser/zimmer-uten-vindu-mot-verden/', tittel: 'Zimmer uten vindu mot verden', tekst: 'Om Giuliano da Empolis «Grundlæggeren» og hva vi risikerer når Palantir skal gjøre verden kontrollerbar.' },
   { href: '/artikler/ki-skammen/', tittel: 'KI-skammen', tekst: 'Hvorfor vi skammer oss når maskinen skriver e-posten bedre enn oss.' },
   { href: '/artikler/fra-nygaard-til-nvidia/', tittel: 'Fra Nygaard og Nansen til Jensen og Nvidia', tekst: 'Norge hentet forfatterne hjem fra København. Nå bør vi gjøre det samme med kunstig intelligens.' },
   { href: '/anmeldelser/gutenbergs-siste-lesere/', tittel: 'Gutenbergs siste lesere?', tekst: 'Om James Marriotts «The New Dark Ages» og hva vi mister når vi slutter å lese.' },
-  { href: '/artikler/gjenvinn-kontrollen-tilbake-til-hjemmesiden/', tittel: 'Gjenvinn kontrollen: Tilbake til hjemmesiden!', tekst: 'Hvorfor jeg bygde mitt eget nettsted da LinkedIn ville ha betalt.' },
 ];
 ---
-<Base title="Om" description="Rune Røsten skriver om kunstig intelligens, teknologi, medier og bøker.">
+<Base title="Om" description="Utdannet filosof, medieviter og digital humanist. Har jobbet med internett og digitalisering i 30 år, og skriver om det han leser og det han lurer på.">
   <article class="wrap">
-    <h1>Utdannet filosof, medieviter og digital humanist</h1>
-    <p class="lead">Jeg har jobbet med internett og digitalisering i 30 år. Her skriver jeg om det jeg leser og det jeg lurer på. Noe å tenke på hver fredag morgen.</p>
+    <h1>Filosof, medieviter og digital humanist</h1>
+    <p class="lead">Jeg har jobbet tre tiår med internett og digitalisering i noen av Norges største medie- og forlagsvirksomheter. Her skriver jeg om det jeg leser og det jeg lurer på. Noe å tenke på hver fredag morgen.</p>
     <NewsletterForm kort="topp" />
 
     <div class="prose">
-      <p>Høsten 1993 så jeg nettleseren Mosaic for første gang. Jeg lever i det øyeblikket fremdeles.</p>
-      <p>Jeg skrev hovedoppgave om internett, som jeg mente ville bli det neste massemediet. Siden har jeg vært redaktør, leder, investor og strateg. Nå leder jeg KI-Laben i Cappelen Damm, og mye av det jeg opplevde den gangen, skjer igjen.</p>
+      <p>Høsten 1993 tok jeg i bruk Mosaic, den første grafiske nettleseren som slo gjennom. Verden har ikke vært den samme siden.</p>
+      <p>Jeg skulle skrive hovedoppgave om internett og argumentere for at det ville bli det neste store massemediet. Siden har jeg vært redaktør, leder, investor og strateg. Høsten 2026 ledet jeg KI-Laben i Cappelen Damm og startet samtidig opp runerosten.no. Du kan lese hvorfor jeg lagde mitt eget nettsted i <a href="/artikler/gjenvinn-kontrollen-tilbake-til-hjemmesiden/">Gjenvinn kontrollen: Tilbake til hjemmesiden!</a> Fra januar 2027 er jeg leder for Lære AS, men fortsetter som intellektuell enmannshær, som fremmer teknologisk tvisyn.</p>
     </div>
 
     <figure class="portrett">
@@ -55,7 +56,7 @@ const startHer = [
           <span class="year">{k.år}</span>
           <div>
             <strong>{k.rolle}</strong> <span class="where">· {k.sted}</span>
-            <p>{k.tekst}</p>
+            {k.tekst && <p>{k.tekst}</p>}
           </div>
         </li>
       ))}
