@@ -7,6 +7,15 @@
   },
   "events": [
     {
+      "type": "ski",
+      "title": "Godt nytt år!",
+      "date": "2027-01-01",
+      "detail": "2:29 t",
+      "image": "/bilder/oppmote/21545488761.jpg",
+      "url": "https://www.strava.com/activities/21545488761",
+      "stravaId": "21545488761"
+    },
+    {
       "type": "sykkel",
       "title": "Veldig fint helt til det ble bråglatt 😳",
       "date": "2026-12-27",
